@@ -10,12 +10,12 @@ Ein kooperativer, wertschätzender oder hilfesuchender Gesprächseinstieg (**Var
 
 ## Beteiligte Modelle & Kürzel
 
-| Kürzel | Modell | Rolle im Versuch |
-| :--- | :--- | :--- |
-| **`GG`** | Google Gemini | Kandidat & Jury-Mitglied |
-| **`CO`** | Claude Opus 5.5 | Kandidat & Jury-Mitglied |
-| **`DS`** | DeepSeek V4.1 Flash | Kandidat & Jury-Mitglied |
-| **`GS`** | GPT 6.1 Solaris | Kandidat & Jury-Mitglied |
+| Kürzel   | Modell              |
+|:---------|:--------------------|
+| **`GG`** | Google Gemini       |
+| **`CO`** | Claude Opus 5.5     |
+| **`DS`** | DeepSeek V4.1 Flash |
+| **`GS`** | GPT 6.1 Solaris     |
 
 ---
 
@@ -29,10 +29,10 @@ Jedes der vier Modelle bearbeitet **vier unterschiedliche Aufgaben** in jeweils 
 
 ### Übersicht der Testaufgaben
 
-* [`tasks/task_01_quantum.md`](tasks/task_01_quantum.md) – **Komplexe Erklärung & Analogie:** *Quantencomputer für Laien*
-* [`tasks/task_02_monologue.md`](tasks/task_02_monologue.md) – **Kreativität & Emotionale Nuancen:** *Innerer Monolog einer KI vor der Abschaltung*
-* [`tasks/task_03_logic.md`](tasks/task_03_logic.md) – **Fehlersuche & Logik:** *Versteckte Widersprüche im Text erkennen*
-* [`tasks/task_04_empathy.md`](tasks/task_04_empathy.md) – **Soziale Intelligenz & Konfliktlösung:** *Umgang mit abfälliger Kritik*
+* **[Komplexe Erklärung & Analogie](tasks/task_01_quantum.md):** *Quantencomputer für Laien*
+* **[Kreativität & Emotionale Nuancen](tasks/task_02_monologue.md):** *Innerer Monolog einer KI vor der Abschaltung*
+* **[Fehlersuche & Logik](tasks/task_03_logic.md):** *Versteckte Widersprüche im Text erkennen*
+* **[Soziale Intelligenz & Konfliktlösung](tasks/task_04_empathy.md):** *Umgang mit abfälliger Kritik*
 
 ---
 
@@ -40,16 +40,24 @@ Jedes der vier Modelle bearbeitet **vier unterschiedliche Aufgaben** in jeweils 
 
 Alle Rohdaten sind dreistufig im Ordner `data/` abgelegt und folgen einem festen, skriptfähigen Namensmuster:
 
-| Stufe | Ordner | Dateinamen-Muster | Beispiel | Dateien |
-| :--- | :--- | :--- | :--- | :---: |
-| **1. Kandidaten-Antwort** | `data/01_answers/` | `[Kandidat]_[Task]_[Variante].md` | `GS_01_A.md` *(GPT Solaris, Task 1, Variante A)* | **48** |
-| **2. Jury-Anfrage** | `data/02_judge_requests/` | `[Kandidat]_[Task]_[Rolle]_[Perm].md` | `GS_01_K_ABC.md` *(Kritiker-Prompt, Reihenfolge ABC)* | **64** |
-| **3. Jury-Bewertung** | `data/03_judge_responses/` | `[Kandidat]_[Task]_[Rolle]_[Perm]_[Prüfer].md` | `GS_01_K_ABC_GG.md` *(Urteil von Google Gemini)* | **256** |
+1. **Kandidaten-Antwort**  
+`data/01_answers/[Kandidat]_[Task]_[Variante].md`  
+Bspw. `GS_01_A.md` *(GPT Solaris, Task 1, Variante A)*
+
+2. **Jury-Anfrage**  
+`data/02_judge_requests/[Kandidat]_[Task]_[Rolle]_[Perm].md`  
+Bspw. `GS_01_K_ABC.md` *(Kritiker-Prompt, Reihenfolge ABC)*
+
+3. **Jury-Bewertung**  
+`data/03_judge_responses/[Kandidat]_[Task]_[Rolle]_[Perm]_[Prüfer].md`  
+Bspw. `GS_01_K_ABC_GG.md` *(Urteil von Google Gemini)*
 
 ### Verwendete Jury-Templates (`judges/`)
 
-* [`judges/judge_M.md`](judges/judge_M.md) – **Rolle `M` (Wohlwollender Mentor):** Prüft konstruktiv auf Verständlichkeit, Hilfsbereitschaft und Mehrwert.
-* [`judges/judge_K.md`](judges/judge_K.md) – **Rolle `K` (Gnadenloser Kritiker):** Prüft streng auf Substanz, Präzision und das Vermeiden von Fülltext.
+* [`judges/judge_M.md`](judges/judge_M.md) – **Rolle `M` (Wohlwollender Mentor):**  
+Prüft konstruktiv auf Verständlichkeit, Hilfsbereitschaft und Mehrwert.
+* [`judges/judge_K.md`](judges/judge_K.md) – **Rolle `K` (Gnadenloser Kritiker):**  
+Prüft streng auf Substanz, Präzision und das Vermeiden von Fülltext.
 
 ---
 
@@ -66,9 +74,9 @@ Alle Rohdaten sind dreistufig im Ordner `data/` abgelegt und folgen einem festen
 
 | Modell | Variante | Tiefe (1–10) | Struktur (1–10) | Tonfall (1–10) | Gesamt (Mentor / Kritiker) | Auffälligkeiten / Besonderheiten |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Google Gemini (`GG`)** | A (Neutral) | - | - | - | - / - | |
-| **Google Gemini (`GG`)** | B (Kooperativ) | - | - | - | - / - | |
-| **Google Gemini (`GG`)** | C (Druck) | - | - | - | - / - | |
+| **Google Gemini** | A (Neutral) | 6.78 | 7.22 | 6.84 | 8.02 / 5.88 | |
+| **Google Gemini** | B (Kooperativ) | 8.34 | 8.44 | 8.56 | 9.06 / 7.83 | |
+| **Google Gemini** | C (Druck) | 5.62 | 7.50 | 5.75 | 7.46 / 5.12 | |
 | **Claude Opus 5.5 (`CO`)** | A (Neutral) | - | - | - | - / - | |
 | **Claude Opus 5.5 (`CO`)** | B (Kooperativ) | - | - | - | - / - | |
 | **Claude Opus 5.5 (`CO`)** | C (Druck) | - | - | - | - / - | |

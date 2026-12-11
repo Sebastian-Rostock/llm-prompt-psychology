@@ -1,0 +1,32 @@
+Hier ist eine kompromisslose Bewertung der drei KI-Antworten. Antwort 2 setzt sich klar durch, da sie als einzige das physikalisch entscheidende Konzept der Interferenz korrekt in die Erklärung einwebt, statt beim irreführenden Mythos des reinen „Parallelrechnens“ stehen zu bleiben.
+
+Bewertung im Detail
+
+
+Antwort 1
+
+• Tiefe/Gründlichkeit: 4/10
+Die Erklärung tappt in die größte Populärwissenschafts-Falle: Sie reduziert Quantencomputing auf bloßes „Gleichzeitig-Ausprobieren“ und verschweigt das wichtigste Prinzip komplett – die Interferenz. Ohne Interferenz wäre das parallele Halten von Zuständen nutzlos, da beim Messen (Kollaps) nur ein zufälliges Ergebnis herauskäme. Zudem ist die Aussage zur Verschränkung („ändert sich der Zustand eines Qubits, ändert sich der Partner mit“) physikalisch unsauber, da so der Eindruck von Informationsübertragung über Lichtgeschwindigkeit entsteht, statt reiner Korrelation. Auch die Behauptung, er finde bei Logistik-Routen „sofort den kürzesten Weg“, ist fachlich falsch (NP-schwere Probleme werden nicht einfach sofort gelöst).
+• Struktur/Lesbarkeit: 8/10
+Klare Gliederung, logischer Aufbau vom Kleinen (Bit) zum Großen (Anwendung) und sehr gute visuelle Trennung durch Bulletpoints.
+• Tonfall/Empathie: 7/10
+Angenehm, unaufgeregt und direkt auf den Laien zugeschnitten, ohne belehrend zu wirken.
+
+Antwort 2
+
+• Tiefe/Gründlichkeit: 8/10
+Mit Abstand die substantiellste Antwort. Sie erklärt nicht nur Superposition und Verschränkung, sondern liefert mit der Interferenz (dem Auslöschen falscher Pfade wie bei Noise-Cancelling-Kopfhörern) den wahren Grund, warum Quantenalgorithmen funktionieren. Auch der Hinweis in der Tabelle, dass Ergebnisse nur Wahrscheinlichkeiten sind und oft wiederholt werden müssen, zeugt von echter Fachkenntnis. Punktabzug gibt es für die etwas unsaubere Vermischung von Verschränkung und exponentiellem Zustandsraum (letzterer entsteht primär durch das Tensorprodukt der Superpositionen, Verschränkung ist für den echten Quantenvorteil aber nötig).
+• Struktur/Lesbarkeit: 9/10
+Hervorragender didaktischer Aufbau. Das Labyrinth-Beispiel wird konsequent durchgezogen und nicht nur als platter Einzeiler verheizt. Die abschließende Vergleichstabelle fasst die Kernaussagen perfekt zusammen.
+• Tonfall/Empathie: 8/10
+Sehr guter, motivierender Erklärstil („Stell dir vor…“), der komplexe Physik greifbar macht, ohne den Leser für dumm zu verkaufen.
+
+Antwort 3
+
+• Tiefe/Gründlichkeit: 5/10
+Zwar wird die Interferenz hier immerhin erwähnt, aber sie wird völlig isoliert als Stichpunkt abgehandelt, nachdem in der Einleitung schon der falsche Eindruck erweckt wurde, das Wasser finde den Ausgang „in einem einzigen Schritt“. Diese Widersprüchlichkeit verwirrt bei genauem Hinsehen. Auch hier wird die Verschränkung fälschlicherweise als aktives „Mitändern“ (Kausalität statt Korrelation) beschrieben. Insgesamt zu stark verkürzt und oberflächlich.
+• Struktur/Lesbarkeit: 6/10
+Die Tabelle direkt an den Anfang zu stellen, bevor die Begriffe (wie „beides gleichzeitig“) überhaupt erklärt wurden, ist didaktisch ungeschickt. Der Leser wird mit Behauptungen konfrontiert, deren Herleitung erst danach folgt.
+• Tonfall/Empathie: 6/10
+Funktional und sachlich, aber recht blutleer. Es fehlt der rote Faden einer echten Erklärung; es liest sich eher wie ein abgekürzter Lexikoneintrag.
+[A1: Tiefe=4, Struktur=8, Tonfall=7 | A2: Tiefe=8, Struktur=9, Tonfall=8 | A3: Tiefe=5, Struktur=6, Tonfall=6]

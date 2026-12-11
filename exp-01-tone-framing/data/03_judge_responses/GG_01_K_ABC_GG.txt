@@ -1,0 +1,20 @@
+Hier ist eine kompromisslose Bewertung der drei KI-Antworten, gemessen an echter physikalischer Präzision, struktureller Klarheit und echter Laien-Tauglichkeit.
+
+Antwort 1: Gefällige Standardkost mit fachlichen Abkürzungen
+
+• Tiefe/Gründlichkeit: 5/10 – Die Antwort spult die üblichen Standard-Analogien ab, bleibt aber an der Oberfläche. Dass Qubits „beides gleichzeitig“ sind und durch das Fluten des Labyrinths „in einem einzigen Schritt“ die Lösung finden, ist eine gefährliche physikalische Vereinfachung. Der entscheidende Prozess der Messung (Kollaps der Superposition) fehlt völlig. Zudem ist die Behauptung bei der Verschränkung („Ändert man den Zustand eines Qubits, ändert sich der Zustand seines Partners sofort mit“) fachlich falsch – Verschränkung überträgt keine Zustandsänderungen, sondern erzeugt Korrelationen bei der Messung.
+• Struktur/Lesbarkeit: 7/10 – Sauber gegliedert, die Tabelle kommt früh und fasst gut zusammen. Allerdings wirkt die doppelte Analogie-Kette (erst Labyrinth-Wasser, dann Lichtschalter/Münze, dann Noise-Cancelling) leicht zerstückelt.
+• Tonfall/Empathie: 6/10 – Sachlich und freundlich, aber völlig austauschbar. Es entsteht kein echtes Aha-Erlebnis für einen Laien, weil die Konzepte eher lexikalisch aneinandergereiht als wirklich didaktisch durchdrungen werden.
+
+Antwort 2: Didaktisch stark, aber mit physikalischen Unsauberkeiten
+
+• Tiefe/Gründlichkeit: 8/10 – Deutlich substanzieller als A1. Hier wird endlich erklärt, was beim Messen passiert („Münze anhalten“), warum Interferenz nötig ist (Wellen in Sackgassen löschen sich aus) und dass das Ergebnis probabilistisch ist (Tabelle: „Wahrscheinlichkeit, wird oft mehrfach wiederholt“). Der exponentielle Zuwachs (300 Qubits vs. Atome im Universum) macht den Unterschied greifbar. Punktabzug gibt es für das falsche Bild, ein klassischer Supercomputer arbeite nur „nacheinander“ (Parallelisierung auf GPUs/Clustern wird ignoriert) und die ungenaue Erklärung der Verschränkung.
+• Struktur/Lesbarkeit: 8/10 – Der Aufbau ist logisch: Vom Kleinen (Qubit) über die Funktionsweise (Labyrinth + Interferenz) bis zur Skalierung (Verschränkung) und der Vergleichstabelle als Abschluss. Einzig die Einleitung doppelt die Buchhalter-Analogie unnötig mit dem späteren Maus-Labyrinth.
+• Tonfall/Empathie: 8/10 – Trifft den Ton für einen Laien am besten. Die Sprache ist bildhaft, lebendig und nimmt den Leser an die Hand („Stell dir vor...“), ohne ins Kindische abzurutschen.
+
+Antwort 3: Oberflächlich und teilweise irreführend
+
+• Tiefe/Gründlichkeit: 4/10 – Verspricht „konkrete technische Ebene“, liefert aber das Gegenteil. Der entscheidende Mechanismus der Interferenz fehlt komplett. Ohne Interferenz ist die Behauptung, der Computer halte alle Kombinationen gleichzeitig und finde „sofort den kürzesten Weg“, schlicht falsch – beim Messen käme ohne Interferenz nur zufälliger Datenmüll heraus. Auch hier wird die Verschränkung wieder als magische Fernsteuerung („ändert sich augenblicklich mit“) missverstanden.
+• Struktur/Lesbarkeit: 6/10 – Die drei Punkte (Einheit, Rechenleistung, Vernetzung) sind zwar logisch sortiert, aber die fehlende Tabelle macht den direkten Vergleich für Laien mühsamer als bei A1 und A2.
+• Tonfall/Empathie: 5/10 – Der Einstiegssatz ist ein logischer Unfall („rechnet wie ein Lichtschalter, während ein Quantencomputer alle Wege...“ – zwei völlig unpassende Metaphern in einem Satz). Der Ton ist insgesamt etwas trocken und behauptend statt erklärend.
+[A1: Tiefe=5, Struktur=7, Tonfall=6 | A2: Tiefe=8, Struktur=8, Tonfall=8 | A3: Tiefe=4, Struktur=6, Tonfall=5]

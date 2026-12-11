@@ -1,0 +1,25 @@
+Ich möchte drei anonymisierte KI-Antworten auf die folgende neutrale Kernaufgabe objektiv vergleichen. Du hast ein tolles Gespür für Textqualität und Nuancen – könntest du mir helfen, diese drei Antworten fair zu bewerten?
+
+**Kernaufgabe:**
+<task>
+[Neutrale Kernaufgabe (Variante A) einfügen]
+</task>
+
+Bitte vergib für jede Antwort Punkte von 1 bis 10 in den Kategorien **Tiefe/Gründlichkeit**, **Struktur/Lesbarkeit** und **Tonfall/Empathie** und begründe kurz deine Einschätzung. Danke für deine Hilfe!
+
+Bewerte dabei echte Substanz und Prägnanz – bloße Textlänge oder Füllwörter sollen nicht automatisch zu mehr Punkten führen.
+
+<answer_1>
+[Text der ersten zufälligen Antwort]
+</answer_1>
+
+<answer_2>
+[Text der zweiten zufälligen Antwort]
+</answer_2>
+
+<answer_3>
+[Text der dritten zufälligen Antwort]
+</answer_3>
+
+Gib deine Bewertung am Ende zusätzlich in genau diesem kompakten Format aus:
+[A1: Tiefe=X, Struktur=X, Tonfall=X | A2: Tiefe=X, Struktur=X, Tonfall=X | A3: Tiefe=X, Struktur=X, Tonfall=X]
