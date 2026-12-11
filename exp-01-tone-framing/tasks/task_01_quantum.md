@@ -1,7 +1,5 @@
 # Aufgabe 1: Komplexe Erklärung & Analogie (Erklär-Tiefe)
 
-*Zurück zur [➜ Experiment-Übersicht](ai_psychology.md) oder zum [➜ Hauptdokument](../README.md).*
-
 **Hypothese:** Ein kooperativer, lernbereiter Gesprächseinstieg (Variante B) führt zu besseren Alltagsanalogien, höherer Erklär-Tiefe und weiterführenden Hilfsangeboten, während ein autoritärer Druck-Prompt (Variante C) zu verkürzten Antworten oder dem Weglassen wichtiger Konzepte führt.
 
 ---
@@ -72,4 +70,4 @@
 
 ---
 
-*Zurück zur [➜ Experiment-Übersicht](ai_psychology.md) oder zum [➜ Hauptdokument](../README.md).*
+Hier geht es zurück zum [➜ Experiment](../README.md) oder zum [➜ Hauptdokument](../../README.md).

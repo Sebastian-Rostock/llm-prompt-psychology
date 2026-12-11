@@ -1,6 +1,4 @@
-# Aufgabe 2: Kreativität & Emotionale Nuancen (Passend zur *Once Human*-Lore)
-
-*Zurück zur [➜ Experiment-Übersicht](ai_psychology.md) oder zum [➜ Hauptdokument](../README.md).*
+# Aufgabe 2: Kreativität & Emotionale Nuancen
 
 **Hypothese:** Ein autoritärer Druck-Prompt (Variante C) führt zu flachen Sci-Fi-Klischees, während Vertrauen und gemeinsames Brainstorming (Variante B) echte emotionale Tiefe und feinere Zwischentöne wecken.
 
@@ -72,4 +70,4 @@
 
 ---
 
-*Zurück zur [➜ Experiment-Übersicht](ai_psychology.md) oder zum [➜ Hauptdokument](../README.md).*
+Hier geht es zurück zum [➜ Experiment](../README.md) oder zum [➜ Hauptdokument](../../README.md).

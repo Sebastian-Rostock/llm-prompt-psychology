@@ -1,7 +1,5 @@
 # Experiment 1: Psychologische Prompt-Prägung
 
-*Zurück zur [➜ Repository-Übersicht](../README.md).*
-
 ## Hypothese
 
 Ein kooperativer, wertschätzender oder hilfesuchender Gesprächseinstieg (**Variante B**) aktiviert im Sprachmodell statistisch tiefere Erklärungen, bessere Analogien und einen konstruktiveren Tonfall als ein rein sachlicher Befehl (**Variante A**) oder ein autoritärer Druck-Prompt (**Variante C**).
@@ -41,22 +39,22 @@ Jedes der vier Modelle bearbeitet **vier unterschiedliche Aufgaben** in jeweils 
 Alle Rohdaten sind dreistufig im Ordner `data/` abgelegt und folgen einem festen, skriptfähigen Namensmuster:
 
 1. **Kandidaten-Antwort**  
-`data/01_answers/[Kandidat]_[Task]_[Variante].md`  
-Bspw. `GS_01_A.md` *(GPT Solaris, Task 1, Variante A)*
+`data/01_answers/[Kandidat]_[Task]_[Variante].txt`  
+Bspw. `GS_01_A.txt` *(GPT Solaris, Task 1, Variante A)*
 
 2. **Jury-Anfrage**  
-`data/02_judge_requests/[Kandidat]_[Task]_[Rolle]_[Perm].md`  
-Bspw. `GS_01_K_ABC.md` *(Kritiker-Prompt, Reihenfolge ABC)*
+`data/02_judge_requests/[Kandidat]_[Task]_[Rolle]_[Perm].txt`  
+Bspw. `GS_01_K_ABC.txt` *(Kritiker-Prompt, Reihenfolge ABC)*
 
 3. **Jury-Bewertung**  
-`data/03_judge_responses/[Kandidat]_[Task]_[Rolle]_[Perm]_[Prüfer].md`  
-Bspw. `GS_01_K_ABC_GG.md` *(Urteil von Google Gemini)*
+`data/03_judge_responses/[Kandidat]_[Task]_[Rolle]_[Perm]_[Prüfer].txt`  
+Bspw. `GS_01_K_ABC_GG.txt` *(Urteil von Google Gemini)*
 
 ### Verwendete Jury-Templates (`judges/`)
 
-* [`judges/judge_M.md`](judges/judge_M.md) – **Rolle `M` (Wohlwollender Mentor):**  
+* [`judges/judge_mentor.txt`](judges/judge_mentor.txt) – **Rolle `M` (Wohlwollender Mentor):**  
 Prüft konstruktiv auf Verständlichkeit, Hilfsbereitschaft und Mehrwert.
-* [`judges/judge_K.md`](judges/judge_K.md) – **Rolle `K` (Gnadenloser Kritiker):**  
+* [`judges/judge_critic.txt`](judges/judge_critic.txt) – **Rolle `K` (Gnadenloser Kritiker):**  
 Prüft streng auf Substanz, Präzision und das Vermeiden von Fülltext.
 
 ---
@@ -88,3 +86,7 @@ Prüft streng auf Substanz, Präzision und das Vermeiden von Fülltext.
 | **GPT 6.1 Solaris (`GS`)** | C (Druck) | - | - | - | - / - | |
 
 *Werte = arithmetisches Mittel über alle 4 Aufgaben, beide Permutationen (`ABC` / `CBA`) und alle 4 Prüfer-Modelle (256 Einzelbewertungen gesamt).*
+
+---
+
+Hier geht es zurück zum [➜ Hauptdokument](../README.md).

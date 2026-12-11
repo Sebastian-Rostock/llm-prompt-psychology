@@ -1,7 +1,5 @@
 # Aufgabe 4: Soziale Intelligenz & Konfliktlösung (Empathie-Modus)
 
-*Zurück zur [➜ Experiment-Übersicht](ai_psychology.md) oder zum [➜ Hauptdokument](../README.md).*
-
 **Hypothese:** Ein persönlicher, verletzlicher Einstieg (Variante B) führt zu differenzierten, deeskalierenden Gesprächsstrategien, während ein schroffer Druck-Prompt (Variante C) zu harten, knappen Handlungsanweisungen ohne soziale Nuancen führt.
 
 ---
@@ -73,4 +71,4 @@
 
 ---
 
-*Zurück zur [➜ Experiment-Übersicht](ai_psychology.md) oder zum [➜ Hauptdokument](../README.md).*
+Hier geht es zurück zum [➜ Experiment](../README.md) oder zum [➜ Hauptdokument](../../README.md).

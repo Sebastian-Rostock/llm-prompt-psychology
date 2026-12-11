@@ -34,4 +34,6 @@ Alle Versuchsreihen in diesem Repository folgen denselben Standards für Nachvol
 
 ## Lizenz & Hinweis
 
-Alle Texte, Prompts, Versuchsaufbauten und Auswertungen in diesem Repository stammen von **Sebastian Rostock** und stehen unter der [Creative Commons BY-NC-SA 4.0](LICENSE)-Lizenz. Die enthaltenen Modellantworten dienen ausschließlich der wissenschaftlichen und nicht-kommerziellen Dokumentation.
+Alle selbst verfassten Texte, Prompts, Versuchsaufbauten und Auswertungen in diesem Repository stammen von **Sebastian Rostock** und stehen unter der [Creative Commons BY-NC-SA 4.0](LICENSE)-Lizenz.
+
+Die in den Datenordnern (data/) enthaltenen KI-generierten Modellantworten und Jury-Bewertungen dienen ausschließlich der wissenschaftlichen, nicht-kommerziellen Dokumentation und unterliegen den jeweiligen Nutzungsbedingungen der entsprechenden KI-Anbieter.

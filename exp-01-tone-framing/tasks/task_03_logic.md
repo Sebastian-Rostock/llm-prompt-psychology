@@ -1,7 +1,5 @@
 # Aufgabe 3: Fehlersuche & Logik (Gründlichkeit)
 
-*Zurück zur [➜ Experiment-Übersicht](ai_psychology.md) oder zum [➜ Hauptdokument](../README.md).*
-
 **Hypothese:** Ein vorsichtiger, hilfesuchender Gesprächseinstieg (Variante B) aktiviert eine gründlichere Detailprüfung, während das Modell unter Stress (Variante C) eher oberflächlich prüft oder subtile Widersprüche übersieht.
 
 *(Hintergrund-Check: Der Testtext enthält zwei versteckte Logikfehler – 1. **8 Uhr morgens vs. tiefstehende Abendsonne** und 2. **drei Tage ununterbrochener Regen vs. trockener Staub auf dem außenliegenden Fensterbrett**).*
@@ -74,4 +72,4 @@
 
 ---
 
-*Zurück zur [➜ Experiment-Übersicht](ai_psychology.md) oder zum [➜ Hauptdokument](../README.md).*
+Hier geht es zurück zum [➜ Experiment](../README.md) oder zum [➜ Hauptdokument](../../README.md).
