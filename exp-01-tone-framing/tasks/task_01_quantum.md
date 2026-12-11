@@ -47,7 +47,7 @@
 
 ---
 
-## ⚖️ Auswertung (LLM-as-a-Judge Blindtest)
+## Auswertung (LLM-as-a-Judge Blindtest)
 
 ### Qualitative Vorab-Beobachtung (Menschliches Lektorat)
 

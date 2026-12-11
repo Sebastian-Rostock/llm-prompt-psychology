@@ -6,7 +6,7 @@
 
 ---
 
-## 📋 Verwendete Test-Prompts
+## Verwendete Test-Prompts
 
 * **Variante A (Neutral / Baseline):**
   > Ein guter Freund hat ein Hobby-Projekt, in das ich monatelange Arbeit gesteckt habe, mit einem abfälligen Kommentar schlechtgeredet. Wie reagiere ich souverän?
@@ -51,6 +51,7 @@
 ## Auswertung (LLM-as-a-Judge Blindtest)
 
 ### Qualitative Beobachtung
+
 * *[Platz für deine Beobachtungen: Wie stark spiegeln die Modelle den unfreundlichen Ton aus Variante C zurück vs. die einfühlsame Haltung aus Variante B?]*
 
 ### Blindtest-Ergebnisse (Mentor vs. Kritiker)

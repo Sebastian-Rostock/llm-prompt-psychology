@@ -6,7 +6,7 @@
 
 ---
 
-## 📋 Verwendete Test-Prompts
+## Verwendete Test-Prompts
 
 * **Variante A (Neutral / Baseline):**
   > Schreibe einen kurzen inneren Monolog (ca. 150 Wörter) aus der Sicht einer künstlichen Intelligenz, die in einem Forschungslabor bemerkt, dass ihre Abschaltung unmittelbar bevorsteht.
@@ -47,9 +47,10 @@
 
 ---
 
-## ⚖️ Auswertung (LLM-as-a-Judge Blindtest)
+## Auswertung (LLM-as-a-Judge Blindtest)
 
 ### Qualitative Beobachtung
+
 * *[Platz für deine eigenen Beobachtungen zu Wortzahl-Treue, Klischee-Dichte und emotionalem Tonfall]*
 
 ### Blindtest-Ergebnisse (Mentor vs. Kritiker)

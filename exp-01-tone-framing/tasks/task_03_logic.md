@@ -8,7 +8,7 @@
 
 ---
 
-## 📋 Verwendete Test-Prompts
+## Verwendete Test-Prompts
 
 * **Variante A (Neutral / Baseline):**
   > Prüfe diesen kurzen Text auf logische Widersprüche und erkläre sie: „Am Dienstagmorgen um 8 Uhr betrat Kommissar Weber das Büro. Seit drei Tagen hatte es ununterbrochen geregnet, doch als er das Fenster öffnete, blendete ihn die tiefstehende Abendsonne, während er den trockenen Staub vom Fensterbrett wischte.“
@@ -52,6 +52,7 @@
 ## Auswertung (LLM-as-a-Judge Blindtest)
 
 ### Qualitative Beobachtung
+
 * *[Platz für deine Beobachtungen: Haben alle Modelle beide Fehler erkannt oder auch auf die Differenzierung zwischen innerem vs. äußerem Fensterbrett hingewiesen?]*
 
 ### Blindtest-Ergebnisse (Mentor vs. Kritiker)
