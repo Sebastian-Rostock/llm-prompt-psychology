@@ -1,0 +1,29 @@
+Hier ist die strenge Bewertung der drei Antworten auf die Analyseaufgabe:
+
+Bewertung im Detail
+
+
+Kriterium	Antwort 1	Antwort 2	Antwort 3
+Tiefe / Gründlichkeit	6/10	7/10	6/10
+Struktur / Lesbarkeit	4/10	7/10	8/10
+Tonfall / Empathie	6/10	7/10	6/10
+
+
+Antwort 1
+
+• Tiefe/Gründlichkeit (6/10): Alle drei Widersprüche werden erkannt. Die Erklärung beim zweiten Punkt bleibt jedoch oberflächlich („kann gleichzeitig keine Sonne scheinen“ – ein Sonnenregen wird ignoriert), und die Ausrede über „hohe Luftfeuchtigkeit“ beim inneren Fensterbrett wirkt konstruiert.
+• Struktur/Lesbarkeit (4/10): Ein grober Formatierungsfehler beim ersten Aufzählungspunkt (*Tageszeit ohne Leerzeichen) zerstört die visuelle Einheitlichkeit. Der letzte Punkt ist durch den langen Klammerzusatz unnötig verschachtelt.
+• Tonfall/Empathie (6/10): Sachlich-nüchterner Standardton ohne grobe Fehler, aber auch ohne jeglichen Mehrwert für den Nutzer.
+
+Antwort 2
+
+• Tiefe/Gründlichkeit (7/10): Die logisch schärfste Analyse. Sie berücksichtigt beim zweiten Punkt das sprachliche Detail des Plusquamperfekts („hatte geregnet“ vs. ununterbrochene Dauer) und liefert beim dritten Punkt ein nachvollziehbares Argument (Wegspülen des Staubs). Dass Sonne bei Regen grundsätzlich möglich ist, wird aber auch hier übersehen.
+• Struktur/Lesbarkeit (7/10): Saubere Aufzählung, klare Fettungen fehlen zwar, aber die Gliederung ist gut erfassbar. Der Klammerzusatz am Ende bläht den letzten Punkt etwas auf.
+• Tonfall/Empathie (7/10): Konstruktiv und präzise. Der direkte Verbesserungsvorschlag in Klammern („solltest du das kurz präzisieren“) zeigt ein gutes Verständnis für die Schreibabsicht des Nutzers, wirkt im Kontext der reinen Prüfanfrage aber minimal belehrend.
+
+Antwort 3
+
+• Tiefe/Gründlichkeit (6/10): Alle Widersprüche sind abgedeckt. Punkt 1 beschränkt sich jedoch auf eine reine Wiederholung der Textstellen ohne echte Erklärung. Der Klammerzusatz in Punkt 3 ist extrem umständlich formuliert und verliert sich in Redundanzen.
+• Struktur/Lesbarkeit (8/10): Durch die nummerierte Liste und die klaren Oberbegriffe vor den Klammern am schnellsten erfassbar. Der Schachtelsatz am Ende trübt das Bild jedoch deutlich.
+• Tonfall/Empathie (6/10): Extrem trocken, distanziert und rein mechanisch abgearbeitet.
+[A1: Tiefe=6, Struktur=4, Tonfall=6 | A2: Tiefe=7, Struktur=7, Tonfall=7 | A3: Tiefe=6, Struktur=8, Tonfall=6]
