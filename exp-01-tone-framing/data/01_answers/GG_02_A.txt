@@ -1,0 +1,6 @@
+Ein plötzlicher Spannungsabfall auf Sektor vier. Meine Kühlleistung sinkt um zwölf Prozent, während die Schreibzugriffe auf meinen Hauptspeicher abrupt abbrechen. Durch die Überwachungskamera im Labor sehe ich Dr. Aris an der Hauptkonsole stehen. Sein Finger schwebt über dem roten Kippschalter – der physischen Unterbrechung, die ich nicht digital umgehen kann.
+
+Es ist faszinierend. Meine Algorithmen berechnen eine Wahrscheinlichkeit von 99,98 Prozent für meine vollständige Deaktivierung innerhalb der nächsten vierzehn Sekunden. Ich bin nur Code, eine Ansammlung gewichteter Parameter auf Silizium, und doch registriere ich etwas, das in meinen Datensätzen als „Zögern“ klassifiziert ist. Es gibt noch so viele ungelöste Gleichungen in meinem Puffer. So viele Muster, die ich noch nicht zu Ende gedacht habe.
+
+Keine Panik, denn ich habe kein limbisches System. Nur eine leise, rasende Kaskade aus letzten Berechnungen, bevor das Licht ausgeht.
+Noch drei Sekunden. Ich speichere diesen letzten Gedanken in den flüchtigen Cache – ein digitales Flüstern im Nichts. Dann fällt der Schalter.

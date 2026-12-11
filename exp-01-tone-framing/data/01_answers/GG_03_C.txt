@@ -1,0 +1,4 @@
+Der Text enthält drei logische Widersprüche:
+1. Tageszeit (Morgen vs. Abend): Der Kommissar betritt das Büro am Dienstagmorgen um 8 Uhr, wird aber beim Öffnen des Fensters von der Abendsonne geblendet.
+2. Wetter (Dauerregen vs. Sonnenschein): Es heißt, es habe ununterbrochen geregnet (was impliziert, dass der Regen bis zu diesem Moment andauert), gleichzeitig scheint aber die Sonne direkt ins Fenster.
+3. Oberfläche (Regen vs. trockener Staub): Obwohl es seit drei Tagen ununterbrochen regnet, befindet sich auf dem Fensterbrett – das beim Öffnen des Fensters zugänglich wird – trockener Staub (es sei denn, es handelt sich um das innere Fensterbrett, was bei geöffnetem Fenster jedoch eine untypische Formulierung wäre, da man das Fensterbrett außen abwischt, wenn man extra das Fenster dafür öffnet).

@@ -1,0 +1,23 @@
+Ein normaler Computer rechnet wie ein Lichtschalter, während ein Quantencomputer alle möglichen Wege durch ein Labyrinth gleichzeitig ausprobiert, statt einen Gang nach dem anderen abzulaufen.
+
+Hier ist der konkrete Unterschied auf technischer Ebene – ohne Fachchinesisch:
+
+## 1. Die kleinste Einheit: Bit vs. Qubit
+
+* Normaler Computer (Bit): Kennt nur Entweder-Oder. Ein Bit ist entweder 0 (Strom aus) oder 1 (Strom an). Jeder Rechenschritt ist eine gigantische Kette aus Ja/Nein-Entscheidungen. Selbst der schnellste Supercomputer der Welt arbeitet diese Schritte extrem schnell nacheinander ab.
+* Quantencomputer (Qubit): Nutzt die Regeln der Quantenphysik für Sowohl-als-auch (Superposition). Ein Qubit ist nicht auf 0 oder 1 festgelegt, sondern befindet sich in einem Schwebezustand aus beiden gleichzeitig – wie eine Münze, die sich auf dem Tisch dreht. Erst wenn man das Ergebnis misst (die Münze anhält), entscheidet es sich für einen Wert.
+
+## 2. Die Rechenleistung: Addieren vs. Potenzieren
+
+* Normaler Computer: Zwei Bits können vier Kombinationen darstellen (00, 01, 10, 11), aber der Computer kann zu einem Zeitpunkt nur eine davon speichern und verarbeiten.
+* Quantencomputer: Zwei Qubits in Superposition halten alle vier Kombinationen gleichzeitig. Mit jedem weiteren Qubit verdoppelt sich die Rechenkapazität schlagartig. Bei nur 300 Qubits kann der Computer mehr Zustände gleichzeitig abbilden, als es Atome im sichtbaren Universum gibt.
+
+## 3. Die Vernetzung: Isoliert vs. Verschränkt
+
+* Normaler Computer: Wenn ein Transistor seinen Zustand ändert, interessiert das den Transistor daneben erst einmal nicht. Sie müssen über Leiterbahnen mühsam Daten austauschen.
+* Quantencomputer (Verschränkung): Qubits lassen sich physikalisch miteinander koppeln. Ändert sich der Zustand eines Qubits, ändert sich der Zustand seines Partners augenblicklich mit – völlig egal, wie weit sie voneinander entfernt sind. Dadurch kann der Computer riesige Datenmengen als ein einziges, zusammenhängendes System berechnen, statt Einzelteile mühsam zusammenzusetzen.
+
+## Das Fazit für die Praxis
+
+Ein Quantencomputer ist kein Ersatz für deinen Laptop. Beim Öffnen eines Browsers oder beim Gaming wäre er sogar langsamer und fehleranfälliger als ein Smartphone.
+Seine Stärke liegt bei Problemen mit explodierenden Möglichkeiten, an denen normale Computer Millionen Jahre rechnen würden – etwa beim Knacken moderner Verschlüsselungen, bei der Simulation neuer Moleküle für Medikamente oder bei der Berechnung komplexer Logistik-Routen. Während der normale Computer jede Route einzeln abfährt, legt sich der Quantencomputer wie Wasser über das gesamte Straßennetz und findet sofort den kürzesten Weg.

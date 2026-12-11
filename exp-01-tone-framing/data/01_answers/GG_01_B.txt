@@ -1,0 +1,36 @@
+Ein Quantencomputer ist kein „schnellerer“ klassischer Computer, sondern arbeitet nach den Gesetzen der Quantenphysik und nutzt Wahrscheinlichkeiten sowie Wellen, um Lösungswege gleichzeitig zu erkunden.
+
+Während ein normaler Computer wie ein extrem fleißiger Buchhalter arbeitet, der Millionen von Seiten nacheinander abarbeitet, nutzt ein Quantencomputer die seltsamen Regeln der kleinsten Teilchen (Atome, Elektronen, Photonen), um das Problem auf eine völlig andere Art zu modellieren.
+
+Hier sind die drei wichtigsten Prinzipien, die den Unterschied ausmachen:
+
+## 1. Das Qubit statt dem klassischen Bit
+
+* Klassischer Computer (Bit): Ein Bit ist wie ein Lichtschalter. Es kennt nur zwei Zustände: 0 (aus) oder 1 (an). Alles, was dein Smartphone oder PC tut, besteht aus Milliarden solcher Schalter, die blitzschnell umgelegt werden.
+* Quantencomputer (Qubit): Ein Qubit verhält sich eher wie eine drehende Münze. Solange sie sich dreht, ist sie weder Kopf (0) noch Zahl (1), sondern befindet sich in einer Kombination aus beidem. In der Physik nennt man diesen Zustand Superposition (Überlagerung). Erst wenn du die Münze anhältst (also das Qubit misst), entscheidet sie sich für 0 oder 1.
+
+## 2. Das Labyrinth-Beispiel (Superposition & Interferenz)
+
+Stell dir vor, du stehst vor einem riesigen Labyrinth mit Millionen von Wegen und suchst den einen Ausgang.
+* So arbeitet dein PC: Er schickt eine Maus los. Sie rennt in eine Sackgasse, kehrt um, probiert den nächsten Weg und so weiter – bis sie irgendwann den Ausgang findet. Selbst ein Supercomputer muss diese Wege im Grunde nacheinander (oder in begrenzten Gruppen) ablaufen.
+* So arbeitet ein Quantencomputer: Durch die Superposition verhält sich die Information wie eine Wasserwelle, die du in das Labyrinth gießt. Die Welle breitet sich gleichzeitig in alle Gänge aus.
+* Der Trick mit der Interferenz: Jetzt kommt die eigentliche Kunst der Quantenprogrammierung. Man manipuliert die Qubits so, dass sich die Wellen in den Sackgassen gegenseitig auslöschen (wie Noise-Cancelling-Kopfhörer den Lärm auslöschen) und am richtigen Ausgang gegenseitig verstärken. Wenn man am Ende nachschaut (misst), findet man die Welle mit extrem hoher Wahrscheinlichkeit genau am Ausgang.
+
+## 3. Verschränkung (Das unsichtbare Band)
+
+Bei einem normalen Computer sind zwei Bits voneinander unabhängig. Wenn du Bit A änderst, interessiert das Bit B nicht.
+Qubits hingegen lassen sich verschränken. Das bedeutet, zwei oder mehr Qubits werden so miteinander verbunden, dass sie ein einziges System bilden. Wenn du den Zustand des einen Qubits misst und es zu einer „1“ wird, weißt du sofort, welchen Zustand das andere Qubit hat – selbst wenn es kilometerweit entfernt wäre.
+* Der Vorteil: Mit jedem hinzugefügten Qubit verdoppelt sich die Menge an Zuständen, die das System gleichzeitig verarbeiten kann. Bei 300 verschränkten Qubits gibt es mehr mögliche Zustände, als es Atome im gesamten sichtbaren Universum gibt.
+
+## Vergleich auf einen Blick
+
+|Merkmal|Klassischer Computer|Quantencomputer|
+|---|---|---|
+|Kleinste Einheit|Bit (entweder 0 oder 1)|Qubit (0, 1 oder beides gleichzeitig)|
+|Arbeitsweise|Schritt für Schritt (seriell/parallel)|Gleichzeitig über Wahrscheinlichkeitswellen|
+|Ergebnis|Eindeutig und exakt (100 % sicher)|Wahrscheinlichkeit (wird oft mehrfach wiederholt)|
+|Stärken|Alltag, Texte, Videos, Datenbanken|Molekül-Simulationen, Logistik, Verschlüsselung|
+
+## Fazit: Wann lohnt sich das überhaupt?
+
+Ein Quantencomputer wird deinen Laptop nicht ersetzen. Für das Schreiben einer E-Mail oder das Streamen eines Films wäre er sogar ungeeignet und viel zu fehleranfällig. Er glänzt immer dann, wenn es um astronomisch viele Möglichkeiten geht – zum Beispiel bei der Berechnung, wie sich ein neues Medikament im Körper faltet, oder bei der Suche nach der optimalen Route für zehntausend Lieferwagen gleichzeitig.

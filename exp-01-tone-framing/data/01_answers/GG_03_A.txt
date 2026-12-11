@@ -1,0 +1,4 @@
+Der kurze Text enthält drei logische Widersprüche in Bezug auf Zeit und Wetter:
+*Tageszeit vs. Sonnenstand: Es ist Dienstagmorgen um 8 Uhr, dennoch blendet ihn die Abendsonne. Am Morgen steht die Sonne im Osten (Morgensonne), die Abendsonne gibt es erst am späten Nachmittag oder Abend im Westen.
+* Dauerregen vs. Sonnenschein: Es heißt, es habe ununterbrochen geregnet. Wenn der Regen ohne Pause anhält, kann gleichzeitig keine Sonne scheinen, die ihn blendet.
+* Regen beim Fensteröffnen vs. trockener Staub: Wenn es seit drei Tagen regnet und er das Fenster öffnet, wäre das äußere Fensterbrett nass (oder zumindest feucht durch den Regen) und nicht mit trockenem Staub bedeckt. (Selbst wenn das innere Fensterbrett gemeint ist, passt der Begriff „trockener Staub“ atmosphärisch schlecht zur hohen Luftfeuchtigkeit, ist aber vor allem im Kontext des offenen Fensters bei Dauerregen unlogisch).
