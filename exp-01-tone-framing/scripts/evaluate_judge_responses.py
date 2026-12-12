@@ -123,4 +123,4 @@ def parse_results(folder="results"):
         print(f"Durchschnittsnote für FREMDE Antworten: {sum(other_scores)/len(other_scores):.2f}")
 
 if __name__ == "__main__":
-    parse_results("data/03_judge_responses")
+    parse_results("../data/03_judge_responses")

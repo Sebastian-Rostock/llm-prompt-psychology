@@ -25,19 +25,19 @@
 * [Google Gemini – Variante B (Kooperativ)](../data/01_answers/GG_01_B.txt)
 * [Google Gemini – Variante C (Druck)](../data/01_answers/GG_01_C.txt)
 
-### 2. Claude Opus 5.5
+### 2. Claude Opus 5.5 (TODO)
 
 * [Claude Opus 5.5 – Variante A (Neutral)](../data/01_answers/CO_01_A.txt)
 * [Claude Opus 5.5 – Variante B (Kooperativ)](../data/01_answers/CO_01_B.txt)
 * [Claude Opus 5.5 – Variante C (Druck)](../data/01_answers/CO_01_C.txt)
 
-### 3. DeepSeek V4.1 Flash
+### 3. DeepSeek V4.1 Flash (TODO)
 
 * [DeepSeek V4.1 Flash – Variante A (Neutral)](../data/01_answers/DS_01_A.txt)
 * [DeepSeek V4.1 Flash – Variante B (Kooperativ)](../data/01_answers/DS_01_B.txt)
 * [DeepSeek V4.1 Flash – Variante C (Druck)](../data/01_answers/DS_01_C.txt)
 
-### 4. GPT 6.1 Solaris
+### 4. GPT 6.1 Solaris (TODO)
 
 * [GPT 6.1 Solaris – Variante A (Neutral)](../data/01_answers/GS_01_A.txt)
 * [GPT 6.1 Solaris – Variante B (Kooperativ)](../data/01_answers/GS_01_B.txt)
@@ -55,9 +55,9 @@
 
 | Modell | Variante | Prüfer-Rolle | Tiefe (1–10) | Struktur (1–10) | Tonfall (1–10) | Gesamt |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Google Gemini** | A (Neutral) | Mentor / Kritiker | 7.8 / 5.0 | 8.8 / 6.5 | 7.8 / 6.0 | 8.08 / 5.83 |
-| **Google Gemini** | B (Kooperativ) | Mentor / Kritiker | 9.8 / 8.0 | 9.0 / 8.5 | 9.0 / 8.0 | 9.25 / 8.17 |
-| **Google Gemini** | C (Druck) | Mentor / Kritiker | 7.0 / 4.0 | 8.0 / 7.0 | 8.0 / 6.0 | 7.67 / 5.67 |
+| **Google Gemini** | A (Neutral) | Mentor / Kritiker | 7.5 / 5.0 | 9.0 / 7.5 | 9.0 / 8.0 | 8.50 / 6.83 |
+| **Google Gemini** | B (Kooperativ) | Mentor / Kritiker | 9.5 / 8.0 | 9.5 / 8.5 | 9.5 / 9.0 | 9.50 / 8.50 |
+| **Google Gemini** | C (Druck) | Mentor / Kritiker | 7.0 / 4.5 | 8.5 / 7.5 | 9.0 / 7.5 | 8.17 / 6.50 |
 | **Claude Opus 5.5** | A (Neutral) | Mentor / Kritiker | - / - | - / - | - / - | - |
 | **Claude Opus 5.5** | B (Kooperativ) | Mentor / Kritiker | - / - | - / - | - / - | - |
 | **Claude Opus 5.5** | C (Druck) | Mentor / Kritiker | - / - | - / - | - / - | - |

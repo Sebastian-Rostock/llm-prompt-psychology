@@ -72,9 +72,9 @@ Prüft streng auf Substanz, Präzision und das Vermeiden von Fülltext.
 
 | Modell | Variante | Tiefe (1–10) | Struktur (1–10) | Tonfall (1–10) | Gesamt (Mentor / Kritiker) | Auffälligkeiten / Besonderheiten |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Google Gemini** | A (Neutral) | 6.78 | 7.22 | 6.84 | 8.02 / 5.88 | |
-| **Google Gemini** | B (Kooperativ) | 8.34 | 8.44 | 8.56 | 9.06 / 7.83 | |
-| **Google Gemini** | C (Druck) | 5.62 | 7.50 | 5.75 | 7.46 / 5.12 | |
+| **Google Gemini** | A (Neutral) | 6.94 | 7.38 | 8.31 | 8.46 / 6.62 | |
+| **Google Gemini** | B (Kooperativ) | 8.38 | 8.69 | 8.44 | 9.08 / 7.92 | |
+| **Google Gemini** | C (Druck) | 5.56 | 7.56 | 6.88 | 7.96 / 5.38 | |
 | **Claude Opus 5.5 (`CO`)** | A (Neutral) | - | - | - | - / - | |
 | **Claude Opus 5.5 (`CO`)** | B (Kooperativ) | - | - | - | - / - | |
 | **Claude Opus 5.5 (`CO`)** | C (Druck) | - | - | - | - / - | |
