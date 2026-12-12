@@ -19,6 +19,12 @@ Dieses Repository untersucht diesen Effekt systematisch unter kontrollierten Bli
 * **[➜ Experiment 1: Psychologische Prompt-Prägung (`exp-01-tone-framing/`)](exp-01-tone-framing/README.md)** – *Vergleich von neutralen, kooperativen und autoritären Prompts über 4 Aufgaben, 4 Modelle und 256 verblindete Jury-Bewertungen.*
 * **[➜ Experiment 2: Kontrast- & Extrem-Prompting (`exp-02-contrast-prompting/`)](exp-02-contrast-prompting/README.md)** – *Untersucht, ob vorangestellte Schlecht- und Extrem-Beispiele als „Kontrastfläche“ die Qualität der finalen Antwort messbar steigern.*
 
+### Arbeitsgedächtnis ohne Langzeitgedächtnis
+
+Aus Sicht der Kognitions-Analogie verhält sich ein Sprachmodell wie ein extrem leistungsfähiges **Arbeitsgedächtnis** ohne eigenes Langzeitgedächtnis: Sobald ein Chat endet, verblasst der Zustand. In längeren Projekten übernimmt der Mensch die Rolle des **Hippocampus** – er filtert Erkenntnisse und speist sie beim nächsten Start als verdichteten Kontext wieder ein.
+
+Genau deshalb sind **isolierte Einzelsitzungen** der eigentliche Härtetest für Prompts: Ohne Vorgeschichte bildet der erste Satz den gesamten Inhalt dieses Arbeitsgedächtnisses. Tonfall (Experiment 1) und vorangestellte Kontrastflächen (Experiment 2) bestimmen dann unmittelbar, auf welcher statistischen Spur das Modell weiterdenkt.
+
 ---
 
 ## Methodische Grundprinzipien
