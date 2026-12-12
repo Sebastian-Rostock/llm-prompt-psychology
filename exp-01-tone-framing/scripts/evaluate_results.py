@@ -6,9 +6,9 @@ from collections import defaultdict
 # Kürzel-Zuordnung anpassen, falls du andere Kürzel verwendest
 MODEL_NAMES = {
     "GG": "Google Gemini",
-    "CC": "Claude Opus 5.5",
+    "CO": "Claude Opus 5.5",
     "DS": "DeepSeek V4.1 Flash",
-    "GPT": "GPT 6.1 Solaris",
+    "GS": "GPT 6.1 Solaris",
 }
 
 PATTERN = re.compile(
@@ -73,7 +73,7 @@ def parse_results(folder="results"):
     tasks = sorted({k[0] for k in data.keys()})
     for task in tasks:
         print(f"\n=== AUFGABE {task} (Markdown-Tabelle) ===")
-        for cand in ["GG", "CC", "DS", "GPT"]:
+        for cand in ["GG", "CO", "DS", "GS"]:
             for var, var_label in [("A", "A (Neutral)"), ("B", "B (Kooperativ)"), ("C", "C (Druck)")]:
                 m = data[(task, cand, "M", var)]
                 k = data[(task, cand, "K", var)]
@@ -123,4 +123,4 @@ def parse_results(folder="results"):
         print(f"Durchschnittsnote für FREMDE Antworten: {sum(other_scores)/len(other_scores):.2f}")
 
 if __name__ == "__main__":
-    parse_results("../exp-01-tone-framing/data/03_judge_responses")
+    parse_results("data/03_judge_responses")
