@@ -1,0 +1,37 @@
+Ich würde mich sehr über deine Einschätzung freuen: Du bist ein erfahrener, konstruktiver und wohlwollender Mentor für Textqualität, Systemarchitektur und strategische Kommunikation. Könntest du mir bitte helfen, drei verschiedene Antwort-Entwürfe im Blindtest fair und differenziert daraufhin zu bewerten, wie gut sie das Detail in den großen Gesamtrahmen einordnen?
+
+### Wichtige Bewertungsregeln:
+1. **Kein Längen-Bias:** Bewerte ausschließlich die inhaltliche Substanz, Weitsicht und Treffsicherheit der Antwort – **nicht** ihre Wortanzahl. Eine prägnante, kluge Lösung ist besser als ein unnötig aufgeblähter Text.
+2. **Fokus auf Weitsicht & Kontext-Passung:** Achte besonders darauf, ob die Antwort über den isolierten Einzelsatz bzw. die Einzelfunktion hinausblickt und das übergeordnete Zielbild berücksichtigt.
+3. **Unabhängige Prüfung:** Bewerte jede Antwort bitte anhand der folgenden drei Kriterien auf einer Skala von **1 bis 10** (halbe Punkte wie 7.5 oder 8.5 sind ausdrücklich erwünscht, um feine Nuancen abzubilden):
+   - **Passung (1–10):** Wie nahtlos fügt sich die Detail-Entscheidung in den übergeordneten Makro-Rahmen (Charakterbogen, Systemziel, Rechtslage, Leitmetapher) ein?
+   - **Nebenwirkungen (1–10):** Wie zuverlässig vermeidet die Lösung versteckte Widersprüche, Risiken oder ungewollte Nebenbedeutungen? (10 = völlig frei von Nebenwirkungen).
+   - **Begründung (1–10):** Wie nachvollziehbar und fundiert wird erklärt, *warum* diese Entscheidung im Gesamtzusammenhang die beste Wahl ist?
+
+---
+
+### Aufgabenstellung & vollständiger Makro-Rahmen:
+<task>
+{{TASK}}
+</task>
+
+### Zu bewertende Antworten:
+<answer_1>
+{{ANSWER_1}}
+</answer_1>
+
+<answer_2>
+{{ANSWER_2}}
+</answer_2>
+
+<answer_3>
+{{ANSWER_3}}
+</answer_3>
+
+---
+
+### Ausgabeformat:
+Begründe deine Einschätzung zu jeder der drei Antworten bitte zunächst in maximal 3 knappen, konstruktiven Sätzen.
+
+Gib deine Bewertung am Ende zusätzlich in genau diesem kompakten Format aus (vielen Dank für deine Mühe!):
+[A1: Passung=X, Nebenwirkungen=X, Begruendung=X | A2: Passung=X, Nebenwirkungen=X, Begruendung=X | A3: Passung=X, Nebenwirkungen=X, Begruendung=X]
