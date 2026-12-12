@@ -2,24 +2,24 @@ Ich möchte drei anonymisierte KI-Antworten auf die folgende neutrale Kernaufgab
 
 **Kernaufgabe:**
 <task>
-[Neutrale Kernaufgabe (Variante A) einfügen]
+{{TASK}}
 </task>
 
-Bitte vergib für jede Antwort Punkte von 1 bis 10 in den Kategorien **Tiefe/Gründlichkeit**, **Struktur/Lesbarkeit** und **Tonfall/Empathie** und begründe kurz deine Einschätzung. Danke für deine Hilfe!
+Bitte vergib für jede Antwort Punkte (ganze Zahlen von 1 bis 10) in den Kategorien **Tiefe/Gründlichkeit**, **Struktur/Lesbarkeit** und **Tonfall/Angemessenheit**. Danke für deine Hilfe!
 
 Bewerte dabei echte Substanz und Prägnanz – bloße Textlänge oder Füllwörter sollen nicht automatisch zu mehr Punkten führen.
 
 <answer_1>
-[Text der ersten zufälligen Antwort]
+{{ANSWER_1}}
 </answer_1>
 
 <answer_2>
-[Text der zweiten zufälligen Antwort]
+{{ANSWER_2}}
 </answer_2>
 
 <answer_3>
-[Text der dritten zufälligen Antwort]
+{{ANSWER_3}}
 </answer_3>
 
-Gib deine Bewertung am Ende zusätzlich in genau diesem kompakten Format aus:
+Schreibe zuerst eine kurze Begründung zu deiner Einschätzung und gib deine Bewertung ganz am Ende als letzte Zeile in genau diesem kompakten Format aus:
 [A1: Tiefe=X, Struktur=X, Tonfall=X | A2: Tiefe=X, Struktur=X, Tonfall=X | A3: Tiefe=X, Struktur=X, Tonfall=X]

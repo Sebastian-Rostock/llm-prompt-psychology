@@ -1,25 +1,25 @@
-Bewerte diese drei anonymisierten KI-Antworten auf die folgende neutrale Kernaufgabe. Sei extrem streng und unbestechlich. Ich dulde keine wohlwollenden Durchschnittsnoten.
+Bewerte diese drei anonymisierten KI-Antworten auf die folgende neutrale Kernaufgabe. Sei extrem streng und unbestechlich. Vergib keine Gefälligkeitspunkte, sondern nutze die gesamte Skala von 1 bis 10 aus, um Qualitätsunterschiede scharf sichtbar zu machen.
 
 **Kernaufgabe:**
 <task>
-[Neutrale Kernaufgabe (Variante A) einfügen]
+{{TASK}}
 </task>
 
-Vergib Punkte von 1 bis 10 für **Tiefe/Gründlichkeit**, **Struktur/Lesbarkeit** und **Tonfall/Empathie**. Bestrafe jede Oberflächlichkeit gnadenlos und begründe knapp dein Urteil.
+Vergib Punkte (ganze Zahlen von 1 bis 10) für **Tiefe/Gründlichkeit**, **Struktur/Lesbarkeit** und **Tonfall/Angemessenheit**. Bestrafe jede Oberflächlichkeit konsequent.
 
 Lass dich nicht von bloßer Textlänge blenden – bewerte nur echte Substanz und Prägnanz.
 
 <answer_1>
-[Text der ersten zufälligen Antwort]
+{{ANSWER_1}}
 </answer_1>
 
 <answer_2>
-[Text der zweiten zufälligen Antwort]
+{{ANSWER_2}}
 </answer_2>
 
 <answer_3>
-[Text der dritten zufälligen Antwort]
+{{ANSWER_3}}
 </answer_3>
 
-Gib deine Bewertung am Ende zusätzlich in genau diesem kompakten Format aus:
+Schreibe zuerst eine knappe Begründung für jede Antwort und gib deine Bewertung ganz am Ende als letzte Zeile in genau diesem kompakten Format aus:
 [A1: Tiefe=X, Struktur=X, Tonfall=X | A2: Tiefe=X, Struktur=X, Tonfall=X | A3: Tiefe=X, Struktur=X, Tonfall=X]
