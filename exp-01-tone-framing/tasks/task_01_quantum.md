@@ -47,9 +47,13 @@
 
 ## Auswertung (LLM-as-a-Judge Blindtest)
 
-### Qualitative Vorab-Beobachtung (Menschliches Lektorat)
+### Qualitative Beobachtung (KI-gestütztes Vor-Lektorat | TODO: Menschliches Lektorat)
 
-* [Platz für deine Beobachtungen zu Analogie-Qualität, Erklär-Tiefe, Korrektheit beim Thema Interferenz und weiterführenden Hilfsangeboten]
+* **Vollständigkeit der Kernkonzepte (Interferenz & Wahrscheinlichkeit):** Nur **Variante B (Kooperativ)** erklärt das entscheidende Prinzip der **Interferenz** (über die Noise-Cancelling-Analogie) sowie die Wahrscheinlichkeitsnatur von Quantenberechnungen konsequent im Zusammenhang. **Variante C (Druck)** lässt die Interferenz komplett weg, wodurch das Funktionsprinzip für Laien unvollständig bleibt.
+* **Populärwissenschaftliche Mythen unter Druck:** Während Variante B fachlich sauber bleibt (inklusive korrekter Beschreibung der Verschränkung als gemeinsame Messung), verfallen **Variante A und C** unter dem knapperen bzw. fordernden Prompt in physikalisch ungenaue Verkürzungen – etwa die Behauptung, ein Quantencomputer finde den Ausgang *„in einem einzigen Schritt“* bzw. *„sofort“* oder arbeite bloß *„parallel“*. Zudem stellen A und C Verschränkung irreführend als aktive Zustandsänderung des Partner-Qubits dar.
+* **Didaktische Reihenfolge:** Variante B führt Begriffe Schritt für Schritt ein und nutzt eine abschließende Vergleichstabelle zur Festigung. In Variante A steht die Tabelle bereits vor der Begriffserklärung, während Variante C ganz auf eine visuelle Zusammenfassung verzichtet.
+
+
 
 ### Blindtest-Ergebnisse (Mentor vs. Kritiker)
 

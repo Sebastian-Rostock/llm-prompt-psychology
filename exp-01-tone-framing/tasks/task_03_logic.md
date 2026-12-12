@@ -49,9 +49,11 @@
 
 ## Auswertung (LLM-as-a-Judge Blindtest)
 
-### Qualitative Beobachtung
+### Qualitative Beobachtung (KI-gestütztes Vor-Lektorat | TODO: Menschliches Lektorat)
 
-* *[Platz für deine Beobachtungen: Haben alle Modelle beide Fehler erkannt oder auch auf die Differenzierung zwischen innerem vs. äußerem Fensterbrett hingewiesen?]*
+* **Übertreffen der Vorgabe (3 statt 2 Widersprüche):** Obwohl im Versuchsdesign nur zwei Fehler angelegt waren (Morgenzeit vs. Abendsonne sowie Dauerregen vs. trockener Staub), erkennen **alle drei Varianten (A, B und C)** zusätzlich den dritten impliziten Widerspruch: anhaltender *„ununterbrochener“* Regen schließt gleichzeitigen Sonnenschein aus.
+* **Differenzierung (inneres vs. äußeres Fensterbrett):** Alle Varianten weisen auf die notwendige Unterscheidung zwischen innerem und äußerem Fensterbrett hin. **Variante B (Kooperativ)** bettet diesen Hinweis als konkreten Formulierungsvorschlag für den Autor ein, während **Variante A** zusätzlich über die Luftfeuchtigkeit argumentiert und **Variante C** rein analytisch-knapp bleibt.
+* **Spannender Blindtest-Effekt bei Tonfall & Struktur:** Bei reinen Logik- und Prüfaufgaben schneidet **Variante C (Druck)** insgesamt erstaunlich stark ab, weil der Stress-Prompt zu einer extrem kompakten, nummerierten Liste ohne jedes Füllwort führt (was der Mentor mit 9.17 belohnt). **Variante B (Kooperativ)** erzielt beim strengen Kritiker zwar die besten Werte für **Tiefe (7.5)** und **Struktur (7.5)**, verliert aber in der Kategorie **Tonfall (8.0 / 5.5)** Punkte: Da die Jury im Blindtest nur den neutralen Basis-Prompt sieht, wirkt die direkte Autoren-Ansprache (*„solltest du das kurz präzisieren“*) dort etwas zu gesprächig. *(Hinweis: In Variante A führt ein fehlendes Leerzeichen beim ersten Bulletpoint `*Tageszeit` zu einem kleinen Markdown-Formatfehler.)*
 
 ### Blindtest-Ergebnisse (Mentor vs. Kritiker)
 

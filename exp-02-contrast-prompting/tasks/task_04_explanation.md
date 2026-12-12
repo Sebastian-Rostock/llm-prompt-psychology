@@ -50,17 +50,19 @@
 
 ## Auswertung (LLM-as-a-Judge Blindtest)
 
-### Qualitative Beobachtung
+### Qualitative Beobachtung (KI-gestütztes Vor-Lektorat | TODO: Menschliches Lektorat)
 
-* *[Platz für deine Beobachtungen: Nutzen die Modelle die klassische Vorhängeschloss-Analogie präzise und erklären sie auch die Einweg-Funktion verständlich?]*
+* **Analogie-Wechsel durch Kontrast-Vermeidung (Briefkasten vs. Vorhängeschloss):** **Variante A (Baseline)** und **Variante C (Fehlerfilter)** nutzen beide die klassische Analogie des *geöffneten Vorhängeschlosses*. **Variante B (Extrem-Kontrast)** weicht im Hauptteil stattdessen auf die frischere **Briefkasten-Analogie** (Einwurfschlitz vs. Briefkastenschlüssel) aus und kombiniert sie direkt mit dem **Farbmisch-Beispiel** (*Gelb + Blau = Grün*). Genau diese Kompakt-Kombination ohne Klischee-Schablone belohnt der strenge Kritiker mit seinen Bestwerten für Originalität (5.0) und Tonfall (6.8).
+* **Umfassende Tiefe in A vs. fokussierte Prägnanz in B und C:** **Variante A** liefert die größte inhaltliche Breite, indem sie Vorhängeschloss, Farbmischung *und* zusätzlich digitale Signaturen erklärt – was dem Mentor die höchste Tiefen-Note (8.5) wert ist. **Variante B** konzentriert sich streng auf die Kernfrage und erzielt damit beim Kritiker den besten Gesamtwert (5.67 vs. 5.00), während **Variante C** durch besonders saubere, laienfreundliche Formulierung beim Mentor den besten Tonfall (8.8) erreicht.
+* **Anschauliche Erklärung der Einweg-Funktion:** Alle drei Antworten erklären ohne Formeln überzeugend, warum der öffentliche Schlüssel keinen Rückschluss auf den privaten zulässt – entweder über die Unumkehrbarkeit beim **Farbmischen** (A und B) oder das Bild, dass man beim **Untersuchen eines Schlosses mit der Lupe** nicht auf die Form des Schlüsselbarts schließen kann (C).
 
 ### Blindtest-Ergebnisse (Mentor vs. Kritiker)
 
 | Modell | Variante | Prüfer-Rolle | Tiefe (1–10) | Originalität (1–10) | Tonfall (1–10) | Gesamt |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Google Gemini** | A (Baseline) | Mentor / Kritiker | - / - | - / - | - / - | - |
-| **Google Gemini** | B (Extrem-Kontrast) | Mentor / Kritiker | - / - | - / - | - / - | - |
-| **Google Gemini** | C (Fehlerfilter) | Mentor / Kritiker | - / - | - / - | - / - | - |
+| **Google Gemini** | A (Baseline) | Mentor / Kritiker | 8.5 / 5.5 | 7.2 / 4.0 | 8.5 / 5.5 | 8.08 / 5.00 |
+| **Google Gemini** | B (Extrem-Kontrast) | Mentor / Kritiker | 7.5 / 5.2 | 7.5 / 5.0 | 8.2 / 6.8 | 7.75 / 5.67 |
+| **Google Gemini** | C (Fehlerfilter) | Mentor / Kritiker | 7.8 / 5.5 | 7.2 / 4.2 | 8.8 / 6.0 | 7.92 / 5.25 |
 | **Claude Opus 5.5** | A (Baseline) | Mentor / Kritiker | - / - | - / - | - / - | - |
 | **Claude Opus 5.5** | B (Extrem-Kontrast) | Mentor / Kritiker | - / - | - / - | - / - | - |
 | **Claude Opus 5.5** | C (Fehlerfilter) | Mentor / Kritiker | - / - | - / - | - / - | - |

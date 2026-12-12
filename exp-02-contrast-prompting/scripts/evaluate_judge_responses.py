@@ -18,7 +18,7 @@ PATTERN = re.compile(
     r"A3:\s*Tiefe=(\d+(?:\.\d+)?),\s*Originalitaet=(\d+(?:\.\d+)?),\s*Tonfall=(\d+(?:\.\d+)?)\]"
 )
 
-def parse_results(folder="data/03_judge_responses"):
+def parse_results(folder="../data/03_judge_responses"):
     files = sorted(glob.glob(os.path.join(folder, "*.txt")))
     if not files:
         print(f"Keine Dateien in '{folder}/' gefunden.")
@@ -122,4 +122,4 @@ def parse_results(folder="data/03_judge_responses"):
         print(f"Durchschnittsnote für FREMDE Antworten: {sum(other_scores)/len(other_scores):.2f}")
 
 if __name__ == "__main__":
-    parse_results("data/03_judge_responses")
+    parse_results()

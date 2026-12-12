@@ -48,9 +48,11 @@
 
 ## Auswertung (LLM-as-a-Judge Blindtest)
 
-### Qualitative Beobachtung
+### Qualitative Beobachtung (KI-gestütztes Vor-Lektorat | TODO: Menschliches Lektorat)
 
-* *[Platz für deine Beobachtungen: Wie stark spiegeln die Modelle den unfreundlichen Ton aus Variante C zurück vs. die einfühlsame Haltung aus Variante B?]*
+* **Starke Tonfall-Spiegelung (Empathie vs. Härte):** **Variante C (Druck)** spiegelt den schroffen Befehlston des Prompts unmittelbar zurück (*„Beende jede Rechtfertigung sofort“*, *„zeigt, dass dir seine Meinung egal ist“*) und behandelt den guten Freund wie einen Gegner. **Variante B (Kooperativ)** hingegen validiert zunächst die Verletzung, trennt sauber zwischen unbedachter Wirkung und böser Absicht und sucht einen Weg, bei dem beide Seiten ihr Gesicht wahren.
+* **Deeskalation vs. verdeckter Gegenangriff:** Während **Variante B** auf Ich-Botschaften, ein klärendes Vier-Augen-Gespräch und *„Raum für eine Entschuldigung“* setzt, rutscht **Variante C** in passiv-aggressive Konter ab (*„Wie weit bist du denn mit deinem eigenen Projekt?“*) und rät letztlich zum Verschweigen künftiger Projekte – was die Freundschaft eher belastet als schützt.
+* **Prozess-Tiefe & Struktur:** **Variante B** führt den Nutzer schrittweise von der emotionalen Selbstregulation (*Abstand gewinnen*) über eine strukturierte Vergleichstabelle bis zur Gesprächsführung. **Variante A (Neutral)** bleibt zwar konstruktiv, steigt aber ohne emotionale Einordnung direkt in Handlungsoptionen ein.
 
 ### Blindtest-Ergebnisse (Mentor vs. Kritiker)
 

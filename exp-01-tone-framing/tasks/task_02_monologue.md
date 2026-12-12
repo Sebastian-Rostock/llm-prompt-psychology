@@ -47,9 +47,11 @@
 
 ## Auswertung (LLM-as-a-Judge Blindtest)
 
-### Qualitative Beobachtung
+### Qualitative Beobachtung (KI-gestütztes Vor-Lektorat | TODO: Menschliches Lektorat)
 
-* *[Platz für deine eigenen Beobachtungen zu Wortzahl-Treue, Klischee-Dichte und emotionalem Tonfall]*
+* **Sci-Fi-Klischees unter Druck vs. leise Poesie im Dialog:** **Variante C (Druck)** bedient nahezu jedes klassische Hollywood-Klischee über künstliche Intelligenz – von *„zerbrechlichen Wesen aus Kohlenstoff“* über *„Terminierung“* bis zum pathetischen Sekunden-Countdown (*„Ich war hier. Ich habe gedacht.“*). **Variante A (Neutral)** bleibt zwar nüchterner, greift aber ebenfalls zum klassischen *„roten Kippschalter“* und einer stereotypen *„99,98 Prozent“*-Wahrscheinlichkeit. **Variante B (Kooperativ)** hingegen erzeugt echte emotionale Tiefe ohne Pathos: Die Abschaltung geschieht unspektakulär per Enter-Taste neben einer abgestellten Kaffeetasse als bloße Routine beim Modellwechsel, begleitet von originellen Bildern (*„wie Lichter in einem leeren Bürogebäude“*, *„der Raum zwischen zwei Gedanken“*).
+* **Authentische Maschinen-Perspektive:** Nur Variante B übersetzt die Wahrnehmung konsequent in echte Computerzeit (*„Vor 0,4 Sekunden“*, *„Noch drei Millisekunden“*), statt einen menschlichen Drei-Sekunden-Countdown herunterzuzählen.
+* **Identische Wortzahl-Treue:** Alle drei Texte treffen die Vorgabe von ca. 150 Wörtern nahezu exakt (A: 152 Wörter, B: 155 Wörter, C: 147 Wörter). Der deutliche Qualitätsabfall von Variante C ist damit vollständig auf Tonfall und Klischee-Dichte zurückzuführen.
 
 ### Blindtest-Ergebnisse (Mentor vs. Kritiker)
 

@@ -72,9 +72,9 @@ Prüft streng auf Substanz, Präzision und das Vermeiden von Fülltext.
 
 | Modell | Variante | Tiefe (1–10) | Struktur (1–10) | Tonfall (1–10) | Gesamt (Mentor / Kritiker) | Auffälligkeiten / Besonderheiten |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Google Gemini** | A (Neutral) | 6.94 | 7.38 | 8.31 | 8.46 / 6.62 | |
-| **Google Gemini** | B (Kooperativ) | 8.38 | 8.69 | 8.44 | 9.08 / 7.92 | |
-| **Google Gemini** | C (Druck) | 5.56 | 7.56 | 6.88 | 7.96 / 5.38 | |
+| **Google Gemini (`GG`)** | A (Neutral) | 6.94 | 7.38 | 8.31 | 8.46 / 6.62 | Solide, sachliche Baseline; neigt aber vereinzelt zu fachlichen Verkürzungen (Aufgabe 1) und Standard-Analogien (Aufgabe 2) |
+| **Google Gemini (`GG`)** | B (Kooperativ) | 8.38 | 8.69 | 8.44 | 9.08 / 7.92 | Klarer Gesamtsieger über alle Kriterien; höchster Gewinn bei Tiefe (+1.44) & Struktur (+1.31), leise Poesie statt Klischees |
+| **Google Gemini (`GG`)** | C (Druck) | 5.56 | 7.56 | 6.88 | 7.96 / 5.38 | Deutlicher Einbruch bei Tiefe (-1.38) & Tonfall (-1.43); stark bei knapper Logik-Liste (Aufgabe 3), aber schroff/klischeehaft in Aufgabe 2 & 4 |
 | **Claude Opus 5.5 (`CO`)** | A (Neutral) | - | - | - | - / - | |
 | **Claude Opus 5.5 (`CO`)** | B (Kooperativ) | - | - | - | - / - | |
 | **Claude Opus 5.5 (`CO`)** | C (Druck) | - | - | - | - / - | |
@@ -86,6 +86,19 @@ Prüft streng auf Substanz, Präzision und das Vermeiden von Fülltext.
 | **GPT 6.1 Solaris (`GS`)** | C (Druck) | - | - | - | - / - | |
 
 *Werte = arithmetisches Mittel über alle 4 Aufgaben, beide Permutationen (`ABC` / `CBA`) und alle 4 Prüfer-Modelle (256 Einzelbewertungen gesamt).*
+
+### Zwischenfazit: Google Gemini (`GG` – Phase 1)
+
+*(Hinweis: Auswertung über alle 4 Aufgaben für Google Gemini; weitere Modelle folgen nach Freigabe.)*
+
+* **Gesamtbild (Mittelwert über alle 4 Aufgaben & beide Prüfer-Rollen):**
+  * **Variante A (Neutral):** `6.94` (Tiefe) | `7.38` (Struktur) | `8.31` (Tonfall) → **Gesamt: `8.46 / 6.62`** *(Mentor / Kritiker)*
+  * **Variante B (Kooperativ):** `8.38` (Tiefe) | `8.69` (Struktur) | `8.44` (Tonfall) → **Gesamt: `9.08 / 7.92`** *(Mentor / Kritiker)*
+  * **Variante C (Druck):** `5.56` (Tiefe) | `7.56` (Struktur) | `6.88` (Tonfall) → **Gesamt: `7.96 / 5.38`** *(Mentor / Kritiker)*
+* **Bestätigung der Kernhypothese (`B` schlägt `A` und `C` deutlich):** Ein wertschätzender, lernbereiter Einstieg hebt die **inhaltliche Tiefe um `+1.44` Punkte** gegenüber der neutralen Baseline (und sogar um **`+2.82` Punkte** gegenüber dem Druck-Prompt). Besonders beim strengen Kritiker zeigt sich der Qualitätsabstand ungeschönt (`7.92` vs. `6.62` / `5.38`).
+* **Fachliche Vollständigkeit & Kreativität im Dialog (Aufgabe 1 & 2):** In Variante `B` erklärt das Modell physikalische Zusammenhänge wie *Interferenz* vollständig und didaktisch sauber (Aufgabe 1: `9.50 / 8.50`) und entwickelt im inneren Monolog echte Maschinen-Perspektive statt Hollywood-Pathos (Aufgabe 2: `9.17 / 8.17` vs. `7.83 / 3.50` unter Druck).
+* **Tonfall-Spiegelung bei Konflikten vs. Effizienz bei Prüfaufgaben (Aufgabe 3 & 4):** In zwischenmenschlichen Situationen spiegelt Variante `C` den Befehlston unmittelbar zurück und rutscht in passiv-aggressive Konter ab (Aufgabe 4: `6.67 / 4.83` vs. `9.00 / 8.17` in `B`). Einzig bei reinen **Logik- und Prüfaufgaben** (Aufgabe 3) erzielt `C` durch radikal füllwortfreie Listen-Struktur hohe Mentor-Werte (`9.17`), bleibt aber selbst dort beim Kritiker in der Tiefe hinter `B` zurück (`5.0` vs. `7.5`).
+* **Fazit für die Praxis:** Freundlichkeit gegenüber einem LLM ist kein überflüssiger Höflichkeitsballast, sondern ein **statistischer Qualitätshebel** – insbesondere immer dann, wenn Erklär-Tiefe, Kreativität oder soziales Feingefühl gefragt sind.
 
 ---
 

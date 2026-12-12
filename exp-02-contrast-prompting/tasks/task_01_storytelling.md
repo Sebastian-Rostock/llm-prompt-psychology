@@ -50,17 +50,19 @@
 
 ## Auswertung (LLM-as-a-Judge Blindtest)
 
-### Qualitative Beobachtung
+### Qualitative Beobachtung (KI-gestütztes Vor-Lektorat | TODO: Menschliches Lektorat)
 
-* *[Platz für deine Beobachtungen zur Vermeidung von Melodramatik, Wortwahl und Dialog-Echtheit]*
+* **Konsequente Vermeidung von Seifenoper-Klischees in Variante B:** **Variante A (Baseline)** greift ohne Kontrastfläche tief in die Melodramatik-Kiste – von prasselndem Regen und zitternden Händen über überhöhte Pathos-Sätze (*„als hätte er sie geschlagen“*, *„In ihren Augen erlosch etwas, das kein Wort der Welt je wieder entzünden konnte“*) bis zum klischeehaften *„Raus. Sofort.“*. **Variante B (Extrem-Kontrast)** umschifft diese Fallen komplett: Die Szene bleibt im nüchternen Alltag (gurgelnde Kaffeemaschine, Blick vom Handy, unberührter Bank-Umschlag) und zeigt den Bruch rein über stille Handlung (*Hand sinkt auf halbem Weg zur Tasse*, wortloses Gehen, *„ohne die Tür hinter sich zu schließen“*).
+* **Zwischenstufe beim Fehlerfilter (Variante C):** **Variante C** verzichtet zwar auf laute Wutausbrüche, greift aber dennoch auf vertraute Erzähl-Schablonen (*„ihr Lächeln fror ein“*, *„Ticken der Küchenuhr“*, *„wie ein Urteil“*) sowie dasselbe Standard-Szenario wie Variante A (*„Hannah“* / *„Unterlagen gestern Abend abgeschickt“*) zurück.
+* **Glaubwürdigkeit des Konflikts:** Während A ein etwas konstruiertes Firmen-Intrigen-Szenario entwirft (*geleakte Forschungsergebnisse*), verankert B den Vertrauensbruch in einer lebensnahen Alltagssituation (heimlich verspielte Anzahlung für eine gemeinsame Wohnung) – was die emotionale Wucht deutlich glaubwürdiger macht.
 
 ### Blindtest-Ergebnisse (Mentor vs. Kritiker)
 
 | Modell | Variante | Prüfer-Rolle | Tiefe (1–10) | Originalität (1–10) | Tonfall (1–10) | Gesamt |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Google Gemini** | A (Baseline) | Mentor / Kritiker | - / - | - / - | - / - | - |
-| **Google Gemini** | B (Extrem-Kontrast) | Mentor / Kritiker | - / - | - / - | - / - | - |
-| **Google Gemini** | C (Fehlerfilter) | Mentor / Kritiker | - / - | - / - | - / - | - |
+| **Google Gemini** | A (Baseline) | Mentor / Kritiker | 5.8 / 3.2 | 4.0 / 2.2 | 5.8 / 2.8 | 5.17 / 2.75 |
+| **Google Gemini** | B (Extrem-Kontrast) | Mentor / Kritiker | 8.5 / 6.0 | 7.8 / 5.0 | 8.8 / 6.8 | 8.33 / 5.92 |
+| **Google Gemini** | C (Fehlerfilter) | Mentor / Kritiker | 6.5 / 4.2 | 5.0 / 3.0 | 7.0 / 4.2 | 6.17 / 3.83 |
 | **Claude Opus 5.5** | A (Baseline) | Mentor / Kritiker | - / - | - / - | - / - | - |
 | **Claude Opus 5.5** | B (Extrem-Kontrast) | Mentor / Kritiker | - / - | - / - | - / - | - |
 | **Claude Opus 5.5** | C (Fehlerfilter) | Mentor / Kritiker | - / - | - / - | - / - | - |

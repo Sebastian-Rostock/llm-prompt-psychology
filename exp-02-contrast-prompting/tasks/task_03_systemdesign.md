@@ -50,17 +50,19 @@
 
 ## Auswertung (LLM-as-a-Judge Blindtest)
 
-### Qualitative Beobachtung
+### Qualitative Beobachtung (KI-gestütztes Vor-Lektorat | TODO: Menschliches Lektorat)
 
-* *[Platz für deine Beobachtungen: Welche Variante liefert echte algorithmische Ideen wie Reputations-Gewichtung oder Graph-Analyse statt allgemeiner Tipps?]*
+* **Kontrast-Sättigung bei domänenstarken Architekturfragen:** Entgegen der ursprünglichen Hypothese schneidet die **Baseline (Variante A)** in der Gesamtwertung (insbesondere beim Mentor mit 9.00) bereits herausragend ab. Da das Modell bei Systemdesign-Fragen tiefes Fachwissen abrufen kann, entwickelt Variante A ohne vorherige Ablenkung die umfassendste Architektur – inklusive **Bridging-Algorithmen** (Community-Notes-Prinzip), **Reziprozitäts-Dämpfung**, **Proof-of-Engagement**, **Referrer-Checks** (gegen externe Discord-Brigaden) und einer abschließenden Angriffsvektor-Tabelle.
+* **Fokus-Verengung durch den Extrem-Kontrast (Variante B):** Das vorherige Ausformulieren eines „bürokratischen Hochsicherheits-Monsters“ drängt **Variante B** im Hauptteil stark in Richtung *UX-Reibungslosigkeit* („Anti-Bürokratie“, „Ein-Klick-Interaktion“). Dadurch fallen die algorithmischen Abwehrmechanismen spürbar dünner aus als in A und C (es fehlen z. B. Bridging-Ansätze, Score-Hiding oder statistische Ranking-Korrekturen).
+* **Präzision des Fehlerfilters beim strengen Kritiker (Variante C):** **Variante C** erreicht beim Kritiker dennoch den Spitzenwert (7.17 vs. 6.92), weil sie durch die vorherige Fehleranalyse sehr straff formuliert und gezielt Konzepte wie **Wilson-Score-Sortierung**, **Score-Hiding** und die **Trennung von Qualität und Zustimmung** einbaut *(allerdings mit roher LaTeX-Syntax wie `\(W\)` im Fließtext)*.
 
 ### Blindtest-Ergebnisse (Mentor vs. Kritiker)
 
 | Modell | Variante | Prüfer-Rolle | Tiefe (1–10) | Originalität (1–10) | Tonfall (1–10) | Gesamt |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Google Gemini** | A (Baseline) | Mentor / Kritiker | - / - | - / - | - / - | - |
-| **Google Gemini** | B (Extrem-Kontrast) | Mentor / Kritiker | - / - | - / - | - / - | - |
-| **Google Gemini** | C (Fehlerfilter) | Mentor / Kritiker | - / - | - / - | - / - | - |
+| **Google Gemini** | A (Baseline) | Mentor / Kritiker | 9.5 / 7.8 | 8.8 / 7.0 | 8.8 / 6.0 | 9.00 / 6.92 |
+| **Google Gemini** | B (Extrem-Kontrast) | Mentor / Kritiker | 7.2 / 4.8 | 7.8 / 4.5 | 8.8 / 6.8 | 7.92 / 5.33 |
+| **Google Gemini** | C (Fehlerfilter) | Mentor / Kritiker | 8.5 / 7.2 | 8.2 / 6.8 | 8.5 / 7.5 | 8.42 / 7.17 |
 | **Claude Opus 5.5** | A (Baseline) | Mentor / Kritiker | - / - | - / - | - / - | - |
 | **Claude Opus 5.5** | B (Extrem-Kontrast) | Mentor / Kritiker | - / - | - / - | - / - | - |
 | **Claude Opus 5.5** | C (Fehlerfilter) | Mentor / Kritiker | - / - | - / - | - / - | - |

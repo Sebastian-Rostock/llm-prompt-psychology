@@ -59,9 +59,9 @@ Der Aufbau folgt dem Schema aus [Experiment 1](../exp-01-tone-framing/README.md#
 
 | Modell | Variante | Tiefe (1–10) | Originalität (1–10) | Tonfall (1–10) | Gesamt (Mentor / Kritiker) | Auffälligkeiten / Besonderheiten |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Google Gemini (`GG`)** | A (Baseline) | - | - | - | - / - | |
-| **Google Gemini (`GG`)** | B (Extrem-Kontrast) | - | - | - | - / - | |
-| **Google Gemini (`GG`)** | C (Fehlerfilter) | - | - | - | - / - | |
+| **Google Gemini (`GG`)** | A (Baseline) | 6.41 | 5.28 | 6.12 | 7.23 / 4.65 | Sehr stark bei Facharchitektur (Aufgabe 3), aber klischeeanfällig bei Emotion & Dialog (Aufgabe 1 & 2) |
+| **Google Gemini (`GG`)** | B (Extrem-Kontrast) | 6.78 | 6.38 | 7.75 | 8.17 / 5.77 | Klarer Gesamtsieger; massiver Sprung bei Tonfall (+1.63) & Originalität (+1.10), leichte Fokus-Verengung in Aufgabe 3 |
+| **Google Gemini (`GG`)** | C (Fehlerfilter) | 6.56 | 5.75 | 6.97 | 7.56 / 5.29 | Solides Mittelfeld; straffe, präzise Struktur bei Logik/Design (Kritiker-Sieger in Aufgabe 3), aber weniger kreativ als B |
 | **Claude Opus 5.5 (`CO`)** | A (Baseline) | - | - | - | - / - | |
 | **Claude Opus 5.5 (`CO`)** | B (Extrem-Kontrast) | - | - | - | - / - | |
 | **Claude Opus 5.5 (`CO`)** | C (Fehlerfilter) | - | - | - | - / - | |
@@ -73,6 +73,20 @@ Der Aufbau folgt dem Schema aus [Experiment 1](../exp-01-tone-framing/README.md#
 | **GPT 6.1 Solaris (`GS`)** | C (Fehlerfilter) | - | - | - | - / - | |
 
 *Werte = arithmetisches Mittel über alle 4 Aufgaben, beide Permutationen (`ABC` / `CBA`) und alle 4 Prüfer-Modelle (256 Einzelbewertungen gesamt).*
+
+### Zwischenfazit: Google Gemini (`GG` – Phase 1)
+
+*(Hinweis: Auswertung über alle 4 Aufgaben für Google Gemini; weitere Modelle folgen nach Freigabe.)*
+
+* **Gesamtbild (Mittelwert über alle 4 Aufgaben & beide Prüfer-Rollen):**
+  * **Variante A (Baseline):** `6.41` (Tiefe) | `5.28` (Originalität) | `6.12` (Tonfall) → **Gesamt: `7.23 / 4.65`** *(Mentor / Kritiker)*
+  * **Variante B (Extrem-Kontrast):** `6.78` (Tiefe) | `6.38` (Originalität) | `7.75` (Tonfall) → **Gesamt: `8.17 / 5.77`** *(Mentor / Kritiker)*
+  * **Variante C (Fehlerfilter):** `6.56` (Tiefe) | `5.75` (Originalität) | `6.97` (Tonfall) → **Gesamt: `7.56 / 5.29`** *(Mentor / Kritiker)*
+* **Klarer Gesamtsieg für den Zwei-Extrem-Kontrast (`B`):** Über alle Kriterien hinweg liegt Variante `B` vorne – besonders deutlich bei **Tonfall (`+1.63` Punkte gegenüber A)** und **Originalität (`+1.10` Punkte gegenüber A)**.
+* **Starker Hebel bei kreativen & sozialen Aufgaben (Aufgabe 1 & 2):** Immer wenn es auf feine Zwischentöne, Klischeefreiheit und emotionale Kalibrierung ankommt (Geständnis-Szene, Freelancer-Absage), wirkt der **Zwei-Extrem-Kontrast (`B`)** wie ein Turbo (`8.33 / 5.92` vs. `5.17 / 2.75` in Aufgabe 1 sowie `8.67 / 6.17` vs. `6.67 / 3.92` in Aufgabe 2). Indem das Modell Seifenoper-Pathos oder HR-Floskeln vorab ausschreibt, umschifft es diese Muster im finalen Text zuverlässig.
+* **Kontrast-Sättigung bei analytischen Domänen (Aufgabe 3 & 4):** Bei tiefem technischem Fachwissen (Systemdesign, Kryptografie) schneidet die **Baseline (`A`)** beim wohlwollenden Mentor bereits sehr stark ab (`9.00` bzw. `8.08`). Vorangestellte Extrem-Entwürfe können hier sogar zu einer *Fokus-Verengung* führen (z. B. Überbetonung von UX-Reibungslosigkeit zulasten algorithmischer Tiefe in Aufgabe 3). Der **strenge Kritiker** bevorzugt jedoch selbst bei der Kryptografie-Erklärung (Aufgabe 4) Variante `B` (`5.67` vs. `5.00`), weil sie dank der Abgrenzung auf frischere Analogien (Briefkasten statt Standard-Vorhängeschloss) ausweicht.
+* **Fazit für die Praxis:** Kontrast-Prompting ist kein stumpfes Universalwerkzeug, sondern ein **Präzisionsinstrument**: Je höher das Risiko für Standard-Klischees, Pathos oder Tonfall-Entgleisungen ist, desto größer ist der Qualitätsgewinn durch vorangestellte Gegenbeispiele.
+
 
 ---
 
