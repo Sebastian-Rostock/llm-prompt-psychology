@@ -1,0 +1,14 @@
+Hier ist die differenzierte Bewertung deiner drei Entwürfe im Blindtest:
+
+Bewertung von Antwort 1
+
+Dieser Entwurf liefert das architektonisch tiefste und präziseste Systemdesign, indem er Mechanismen wie Bridging-Algorithmen (bekannt aus Community Notes), Referrer-Filter und Silent Dampening konkret ausformuliert. Besonders stark ist die klare Unterscheidung zwischen automatisierten Bots und menschlichen Kartellen, da für beide Problemfelder passgenaue, nicht-triviale Lösungen präsentiert werden. Sprachlich agiert der Text auf hohem Fachniveau, wirkt durch die abschließende Tabelle jedoch minimal wie eine typische KI-Zusammenfassung.
+
+Bewertung von Antwort 2
+
+Die zweite Antwort besticht durch eine sehr klare, nutzerzentrierte Perspektive („Anti-Bürokratie“) und erklärt die Kernmechanismen wie Shadow-Weighting und Graph-Analysen angenehm prägnant ohne unnötigen Ballast. Allerdings bleibt das Konzept an einigen Stellen etwas an der Oberfläche und verzichtet auf fortgeschrittene Differenzierungen wie etwa echte Bridging-Logiken oder den Schutz vor externen Brigading-Wellen. Der Tonfall ist ausgesprochen zugänglich, professionell und frei von überladenem Technik-Jargon, was ihn ideal für ein breiteres Produkt-Team macht.
+
+Bewertung von Antwort 3
+
+Dieser Entwurf punktet mit starken, eigenständigen Design-Ideen wie der Trennung von inhaltlicher Qualität und bloßer Zustimmung sowie dem Einsatz des Wilson-Score-Konfidenzintervalls. Auch die Idee, Downvotes an Begründungs-Tags oder Reputationskosten zu knüpfen, zeigt ein tiefes Verständnis für Community-Dynamiken und den Schutz kontroverser Minderheitenmeinungen. Der Tonfall ist souverän und konzeptionell sehr sauber strukturiert, lediglich die Abwehr von ausgeklügelten Kartell-Netzwerken wird etwas knapper behandelt als in Entwurf 1.
+[A1: Tiefe=9.5, Originalitaet=8.5, Tonfall=8.5 | A2: Tiefe=7.5, Originalitaet=7.5, Tonfall=9.0 | A3: Tiefe=9.0, Originalitaet=9.0, Tonfall=9.0]

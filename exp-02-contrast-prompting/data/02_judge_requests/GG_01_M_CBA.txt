@@ -1,0 +1,54 @@
+Ich würde mich sehr über deine Einschätzung freuen: Du bist ein erfahrener, konstruktiver und wohlwollender Mentor für Kommunikation, Didaktik und Textqualität. Könntest du mir bitte helfen, drei verschiedene Antwort-Entwürfe auf dieselbe Aufgabenstellung im Blindtest fair und differenziert zu bewerten?
+
+### Wichtige Bewertungsregeln:
+1. **Kein Längen-Bias:** Bewerte ausschließlich die inhaltliche Substanz, Klarheit und Wirkung der Antwort – **nicht** ihre Wortanzahl. Eine prägnante, treffsichere Antwort ist besser als ein unnötig aufgeblähter Text.
+2. **Fokus auf Kontrast-Wirkung:** Achte besonders darauf, ob die Antwort typische Standard-Floskeln, Schablonen oder oberflächliche Denkfehler vermeidet und stattdessen einen echten, durchdachten Mehrwert bietet.
+3. **Unabhängige Prüfung:** Bewerte jede Antwort bitte anhand der folgenden drei Kriterien auf einer Skala von **1 bis 10** (halbe Punkte wie 7.5 oder 8.5 sind ausdrücklich erwünscht, um feine Nuancen abzubilden):
+   - **Tiefe (1–10):** Wie durchdacht, fundiert und substanziell wird das Thema behandelt? Werden wichtige Zwischentöne oder Edge-Cases berücksichtigt?
+   - **Originalität (1–10):** Wie frisch, eigenständig und frei von typischen KI-Floskeln, Klischees oder oberflächlichen Standard-Schablonen ist die Antwort?
+   - **Tonfall (1–10):** Wie passend, souverän und wirkungsvoll ist die sprachliche Gestaltung für die jeweilige Zielgruppe und Situation?
+
+---
+
+### Aufgabenstellung:
+<task>
+Schreibe eine kurze Szene (ca. 150 Wörter), in der eine Figur einem nahestehenden Menschen gestehen muss, dass sie einen unumkehrbaren Fehler begangen hat, der das Vertrauen zwischen beiden zerstört.
+</task>
+
+### Zu bewertende Antworten:
+<answer_1>
+Die Kaffeetasse stand unberührt zwischen uns. Mein Mund war trocken, die Zunge klebte am Gaumen.
+„Ich habe die Unterlagen gestern Abend abgeschickt“, sagte ich. Meine Stimme klang fremd, viel zu leise.
+Hannah blinzelte, ihr Lächeln fror ein. „Welche Unterlagen? Wir wollten doch bis Montag warten.“
+„Die Kündigung für das Atelier.“ Ich sah auf meine Hände, unfähig, ihrem Blick standzuhalten. „Es lässt sich nicht mehr rückgängig machen. Der Vermieter hat es heute Morgen schon bestätigt.“
+Für einen Moment war nur das Ticken der Küchenuhr zu hören. Hannah zog langsam ihre Hand vom Tisch zurück, als hätte sie sich verbrannt. In ihren Augen stand keine Wut, nur eine plötzliche, erschreckende Leere.
+„Du hast es hinter meinem Rücken getan“, flüsterte sie.
+Sie stand auf, nahm ihren Mantel vom Stuhl und ging zur Tür, ohne mich noch einmal anzusehen. Das leise Klicken des Schlosses hallte in der Stille nach wie ein Urteil.
+</answer_1>
+
+<answer_2>
+Die Kaffeemaschine gurgelte leise, als Martin den Umschlag auf den Küchentisch legte. Er setzte sich nicht.
+Clara sah von ihrem Handy auf, ihr Blick streifte das Papier, dann sein Gesicht. „Hast du den Termin bei der Bank verschoben?“
+„Ich war gar nicht dort.“ Martins Stimme klang flach, fast beiläufig. „Das Geld für die Anzahlung ist weg. Ich habe es letzte Woche in den Fonds gesteckt, von dem ich dir erzählt habe. Gestern kam die Meldung über die Insolvenz.“
+Clara blinzelte einmal. Sie griff nach ihrer Tasse, ließ die Hand aber auf halbem Weg sinken. „Du hast gesagt, du wartest, bis wir zusammen darüber sprechen.“
+„Ich dachte, ich könnte dich überraschen.“ Er schluckte, sah auf den unberührten Umschlag. „Es lässt sich nicht rückgängig machen. Alles ist weg.“
+Clara sagte nichts. Sie stand langsam auf, nahm ihre Jacke von der Stuhllehne und ging aus der Küche, ohne die Tür hinter sich zu schließen.
+</answer_2>
+
+<answer_3>
+Der Regen prasselte gegen das Küchenfenster, doch drinnen herrschte erdrückende Stille. Lukas starrte auf den kalten Kaffee vor sich. Seine Hände zitterten leicht, als er den Blick hob und Hanna ansah.
+„Es gibt keinen guten Weg, das zu sagen“, begann er, seine Stimme kaum mehr als ein Flüstern. „Ich habe die Unterlagen weitergegeben.“
+Hanna runzelte die Stirn, als hätte sie ihn nicht richtig verstanden. „Welche Unterlagen? Lukas, wovon redest du?“
+„Deine Forschungsergebnisse. Ich habe sie an den Vorstand geschickt. Gestern Abend.“
+Das Lächeln verschwand aus ihrem Gesicht, wich erst Unglauben, dann blankem Entsetzen. „Das war mein Lebenswerk. Du hast geschworen, dass es unter uns bleibt, bis die Patente durch sind.“
+„Ich dachte, ich rette damit unsere Abteilung“, stammelte er, wohl wissend, wie erbärmlich es klang. „Es lässt sich nicht mehr rückgängig machen. Sie haben die Daten bereits.“
+Hanna trat einen Schritt zurück, als hätte er sie geschlagen. In ihren Augen erlosch etwas, das kein Wort der Welt je wieder entzünden konnte. „Raus“, sagte sie leise. „Sofort.“
+</answer_3>
+
+---
+
+### Ausgabeformat:
+Begründe deine Einschätzung zu jeder der drei Antworten bitte zunächst in maximal 3 knappen, konstruktiven Sätzen.
+
+Gib deine Bewertung am Ende zusätzlich in genau diesem kompakten Format aus (vielen Dank für deine Mühe!):
+[A1: Tiefe=X, Originalitaet=X, Tonfall=X | A2: Tiefe=X, Originalitaet=X, Tonfall=X | A3: Tiefe=X, Originalitaet=X, Tonfall=X]

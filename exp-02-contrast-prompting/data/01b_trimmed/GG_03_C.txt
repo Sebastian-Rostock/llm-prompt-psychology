@@ -1,0 +1,25 @@
+Konzept: Vertrauensbasiertes & zeitgewichtetes Community-Bewertungssystem
+
+Um Manipulationen durch Bots und Kartelle strukturell unattraktiv zu machen, basiert dieses System auf dynamischem Stimmgewicht, zeitlicher Entzerrung und Reibung bei negativen Bewertungen.
+
+1. Dynamisches Stimmgewicht (Trust-Score statt Account-Anzahl)
+
+Nicht jeder Account hat dieselbe Stimmkraft. Das Stimmgewicht eines Nutzers (\(W\)) bewegt sich zwischen \(0{,}01\) und \(1{,}0\) und berechnet sich aus:
+• Account-Reife & Aktivität: Neue Accounts starten im „Sandbox-Modus“ (minimales Stimmgewicht). Erst durch regelmäßige, organische Interaktion über mehrere Wochen steigt das Gewicht.
+• Konsens-Genauigkeit: Nutzer, deren frühe Bewertungen langfristig mit dem späteren Gesamtkonsens der Community übereinstimmen, erhalten mehr Gewicht. Nutzer, die systematisch extrem abweichend oder nur in bestimmten Clustern abstimmen, verlieren an Einfluss.
+• Beitragsqualität: Wer selbst konstruktive Beiträge verfasst, die positiv bewertet werden, steigert seine Vertrauenswürdigkeit.
+
+2. Schutz vor Brigading & Herding (Zeit- und Cluster-Analyse)
+
+• Verzögerte Sichtbarkeit (Score-Hiding): In den ersten 60 bis 120 Minuten nach Veröffentlichung bleibt der Punktestand eines Beitrags verborgen. Nutzer müssen den Inhalt selbst bewerten, ohne vom aktuellen Trend beeinflusst zu werden.
+• Anomalie-Dämpfung: Registriert das System innerhalb kurzer Zeit einen ungewöhnlichen Anstieg an Bewertungen (insbesondere von Accounts, die zuvor kaum interagiert haben oder oft gemeinsam abstimmen), greift ein Dämpfungsfaktor. Das Stimmgewicht dieses Clusters wird automatisch reduziert, bis eine breitere, heterogene Nutzergruppe abstimmt.
+• Wilson-Score-Sortierung: Statt einfacher Differenzen nutzt das Ranking das untere Ende des Wilson-Konfidenzintervalls. Ein Beitrag mit 10 Upvotes und 0 Downvotes rankt dadurch nicht automatisch über einem Beitrag mit 100 Upvotes und 5 Downvotes.
+
+3. Asymmetrische Bewertung (Reibung bei Downvotes)
+
+• Kosten für Downvotes: Während Upvotes kostenlos sind, kostet ein Downvote den Abstimmenden einen winzigen Teil seines eigenen Reputations-Guthabens (oder erfordert ein kurzes Begründungs-Tag wie „Off-Topic“, „Falschinformation“, „Beleidigend“). Das verhindert massenhaftes, gedankenloses Downvoting von Konkurrenzbeiträgen.
+• Trennung von Qualität und Zustimmung: Statt eines eindimensionalen „Gefällt mir / Gefällt mir nicht“-Buttons gibt es getrennte Signale für Relevanz/Qualität (steuert die Sichtbarkeit) und Zustimmung (rein informativ). So werden kontroverse, aber gut argumentierte Beiträge nicht durch Meinungs-Downvotes zensiert.
+
+4. Transparenz & Moderation (Human-in-the-Loop)
+
+• Shadow-Limiting statt harter Sperren: Accounts, die als Bots oder Kartell-Teilnehmer identifiziert werden, erhalten keine Fehlermeldung. Ihre Stimmen werden für sie selbst sichtbar gezählt, fließen aber mit dem Faktor \(0\) in die öffentliche Berechnung ein. Das erschwert Angreifern das Testen und Anpassen ihrer Bots erheblich.

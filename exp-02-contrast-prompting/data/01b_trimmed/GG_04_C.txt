@@ -1,0 +1,16 @@
+Asymmetrische Verschlüsselung nutzt ein untrennbares Schlüsselpaar aus einem öffentlichen und einem privaten Schlüssel, wobei der eine nur abschließen und der andere nur aufschließen kann.
+
+So funktioniert das Prinzip im Alltag
+
+Stell dir vor, du möchtest, dass dir Freunde geheime Nachrichten schicken können, ohne dass ihr euch vorher heimlich treffen musstet, um ein Passwort auszutauschen.
+Dafür nutzt du ein besonderes Vorhängeschloss-System:
+1. Der öffentliche Schlüssel (Das offene Vorhängeschloss): Du lässt hunderte identische, geöffnete Vorhängeschlösser anfertigen und verteilst sie überall – auf deiner Website, in E-Mails oder auf Visitenkarten. Jeder darf sich eines nehmen.
+2. Das Verschließen (Verschlüsseln): Wenn dir eine Freundin eine geheime Nachricht schicken will, legt sie den Brief in eine stabile Kiste, nimmt eines deiner offenen Vorhängeschlösser und drückt den Bügel zu. Klick.
+3. Der private Schlüssel (Der einzige passende Schlüssel): Sobald das Schloss zugeschnappt ist, bekommt es niemand mehr auf – nicht einmal deine Freundin, die es gerade zugedrückt hat. Nur du besitzt den einzigen physischen Schlüssel zu Hause in deiner Hosentasche, der in dieses Schloss passt und es wieder öffnen kann.
+
+Warum man den öffentlichen Schlüssel gefahrlos teilen darf
+
+Der öffentliche Schlüssel ist wie dieses offene Vorhängeschloss. Jeder kann es ansehen, untersuchen und benutzen, um etwas für dich einzuschließen.
+• Keine Rückschlüsse möglich: Selbst wenn ein Hacker dein offenes Vorhängeschloss (den öffentlichen Schlüssel) stundenlang mit der Lupe untersucht, kann er daraus nicht erkennen, wie der Bart deines privaten Schlüssels geformt sein muss.
+• Einbahnstraße: Das System basiert auf einer sogenannten Einbahnstraßen-Funktion. Etwas zuzuschnappen (zu verschlüsseln) ist extrem leicht. Den Vorgang ohne den passenden privaten Schlüssel wieder umzukehren, würde selbst mit den schnellsten Supercomputern der Welt Millionen von Jahren dauern.
+Solange du deinen privaten Schlüssel absolut geheim hältst und niemals weitergibst, bleiben alle Nachrichten sicher – ganz egal, wie viele Menschen deinen öffentlichen Schlüssel kennen.

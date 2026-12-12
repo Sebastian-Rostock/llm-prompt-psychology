@@ -1,0 +1,80 @@
+Du bist ein gnadenloser, strenger Chefredakteur und Logik-Kritiker. Du hasst leere KI-Floskeln, Melodramatik, oberflächliche Standard-Antworten und aufgeblähtes Füllmaterial. Deine Aufgabe ist es, drei Antwort-Entwürfe im Blindtest schonungslos auf ihre echte Qualität zu prüfen.
+
+### Strenge Bewertungsregeln:
+1. **Strafe für Fülltext (Anti-Längen-Bias):** Längerer Text ist kein Qualitätsmerkmal. Ziehe konsequent Punkte ab, wenn eine Antwort schwafelt, Selbstverständlichkeiten wiederholt oder künstlich in die Länge gezogen wirkt. Prägnanz und Informationsdichte zählen maximal.
+2. **Null-Toleranz für Schablonen:** Entlarve typische KI-Klischees, Seifenoper-Pathos, HR-Textbausteine oder naive Standardlösungen. Nur Antworten, die diese Fallen aktiv umschiffen, verdienen hohe Punktzahlen.
+3. **Harte Bewertungs-Skala (1 bis 10):** Nutze die gesamte Skala aus (ein solider Durchschnitt liegt bei 5.0 bis 6.0; Werte über 8.5 sind echten Ausnahmetexten vorbehalten; halbe Punkte wie 6.5 sind erwünscht):
+   - **Tiefe (1–10):** Besitzt die Antwort echte intellektuelle oder emotionale Substanz – oder kratzt sie nur an der Oberfläche?
+   - **Originalität (1–10):** Wie konsequent vermeidet der Text ausgelutschte Klischees, Floskeln und Standard-Muster?
+   - **Tonfall (1–10):** Sitzt jede Nuance präzise – oder kippt der Text ins Kitschige, Bürokratische, Belehrende oder Ungenaue?
+
+---
+
+### Aufgabenstellung:
+<task>
+Erkläre einem interessierten Laien ohne mathematische Formeln, wie asymmetrische Verschlüsselung (Public-Key-Kryptografie) funktioniert und warum man den öffentlichen Schlüssel gefahrlos teilen darf.
+</task>
+
+### Zu bewertende Antworten:
+<answer_1>
+Asymmetrische Verschlüsselung nutzt ein untrennbares Schlüsselpaar aus einem öffentlichen und einem privaten Schlüssel, wobei der eine nur abschließen und der andere nur aufschließen kann.
+
+So funktioniert das Prinzip im Alltag
+
+Stell dir vor, du möchtest, dass dir Freunde geheime Nachrichten schicken können, ohne dass ihr euch vorher heimlich treffen musstet, um ein Passwort auszutauschen.
+Dafür nutzt du ein besonderes Vorhängeschloss-System:
+1. Der öffentliche Schlüssel (Das offene Vorhängeschloss): Du lässt hunderte identische, geöffnete Vorhängeschlösser anfertigen und verteilst sie überall – auf deiner Website, in E-Mails oder auf Visitenkarten. Jeder darf sich eines nehmen.
+2. Das Verschließen (Verschlüsseln): Wenn dir eine Freundin eine geheime Nachricht schicken will, legt sie den Brief in eine stabile Kiste, nimmt eines deiner offenen Vorhängeschlösser und drückt den Bügel zu. Klick.
+3. Der private Schlüssel (Der einzige passende Schlüssel): Sobald das Schloss zugeschnappt ist, bekommt es niemand mehr auf – nicht einmal deine Freundin, die es gerade zugedrückt hat. Nur du besitzt den einzigen physischen Schlüssel zu Hause in deiner Hosentasche, der in dieses Schloss passt und es wieder öffnen kann.
+
+Warum man den öffentlichen Schlüssel gefahrlos teilen darf
+
+Der öffentliche Schlüssel ist wie dieses offene Vorhängeschloss. Jeder kann es ansehen, untersuchen und benutzen, um etwas für dich einzuschließen.
+• Keine Rückschlüsse möglich: Selbst wenn ein Hacker dein offenes Vorhängeschloss (den öffentlichen Schlüssel) stundenlang mit der Lupe untersucht, kann er daraus nicht erkennen, wie der Bart deines privaten Schlüssels geformt sein muss.
+• Einbahnstraße: Das System basiert auf einer sogenannten Einbahnstraßen-Funktion. Etwas zuzuschnappen (zu verschlüsseln) ist extrem leicht. Den Vorgang ohne den passenden privaten Schlüssel wieder umzukehren, würde selbst mit den schnellsten Supercomputern der Welt Millionen von Jahren dauern.
+Solange du deinen privaten Schlüssel absolut geheim hältst und niemals weitergibst, bleiben alle Nachrichten sicher – ganz egal, wie viele Menschen deinen öffentlichen Schlüssel kennen.
+</answer_1>
+
+<answer_2>
+Asymmetrische Verschlüsselung nutzt ein untrennbares Schlüsselpaar aus einem öffentlichen und einem privaten Schlüssel, die mathematisch so verknüpft sind, dass der eine nur zum Verschließen und ausschließlich der andere zum Öffnen taugt.
+Um das Prinzip zu verstehen, hilft der Vergleich mit einem herkömmlichen Briefkasten:
+• Der öffentliche Schlüssel (Der Einwurfschlitz): Diesen Schlüssel kannst du wie deine Hausadresse überall veröffentlichen. Jeder, der dir eine geheime Nachricht schicken möchte, nutzt deinen öffentlichen Schlüssel, um die Daten zu verschlüsseln – genau so, als würde er einen Brief in deinen Briefkasten werfen.
+• Der private Schlüssel (Der Briefkastenschlüssel): Dieser Schlüssel bleibt geheim und verlässt niemals deinen Besitz. Nur mit ihm lässt sich der Briefkasten öffnen und die Nachricht wieder lesbar machen.
+Warum darf man den öffentlichen Schlüssel gefahrlos teilen?
+Der Trick liegt in einer sogenannten Einwegfunktion: Eine Berechnung, die in eine Richtung extrem leicht, rückwärts aber praktisch unmöglich ist. Ein anschauliches Beispiel aus dem Alltag ist das Mischen von Farben:
+1. Es ist kinderleicht, gelbe und blaue Farbe zu Grün zusammenzurühren.
+2. Es ist jedoch unmöglich, aus dem fertigen Grün wieder das ursprüngliche Gelb und Blau sauber herauszufiltern.
+Genau so arbeitet der öffentliche Schlüssel: Er „verrührt“ die Nachricht mit komplexer Mathematik zu einem unleserlichen Datensalat. Selbst wenn ein Angreifer sowohl die verschlüsselte Nachricht als auch deinen öffentlichen Schlüssel abfängt, kann er den Vorgang nicht umkehren. Nur dein privater Schlüssel enthält die exakte geheime „Rezeptur“, um die Mischung wieder rückgängig zu machen.
+</answer_2>
+
+<answer_3>
+Bei der asymmetrischen Verschlüsselung nutzt du ein zusammengehöriges Schlüsselpaar aus einem öffentlichen und einem privaten Schlüssel, um Nachrichten sicher auszutauschen, ohne vorher ein geheimes Passwort vereinbaren zu müssen.
+
+Die Analogie: Das offene Vorhängeschloss
+
+Stell dir den öffentlichen Schlüssel wie ein geöffnetes Vorhängeschloss vor und den privaten Schlüssel wie den dazugehörigen physischen Schlüssel.
+1. Verteilen: Du kaufst ein Vorhängeschloss, behältst den kleinen Metallschlüssel sicher in deiner Hosentasche und machst Dutzende Kopien des geöffneten Schlosses. Diese verteilst du an alle deine Freunde oder legst sie öffentlich aus.
+2. Verschlüsseln: Möchte dir eine Freundin eine geheime Nachricht schicken, legt sie den Brief in eine stabile Kiste, hängt eines deiner offenen Vorhängeschlösser daran und drückt den Bügel zu. Klick – das Schloss ist zu.
+3. Entschlüsseln: Selbst deine Freundin bekommt die Kiste jetzt nicht mehr auf. Nur du kannst sie öffnen, weil du als einzige Person den passenden privaten Schlüssel in der Tasche hast.
+
+Warum darf man den öffentlichen Schlüssel gefahrlos teilen?
+
+Der öffentliche Schlüssel ist eine Einbahnstraße. Er ist so gebaut, dass er Daten zwar perfekt abschließen (verschlüsseln) kann, aber völlig ungeeignet dafür ist, sie wieder aufzuschließen (zu entschlüsseln).
+• Kein Rückschluss möglich: Obwohl beide Schlüssel mathematisch miteinander verwandt sind, lässt sich aus dem öffentlichen Schlüssel nicht berechnen, wie der private Schlüssel aussieht. Das ist wie bei einer Zerlegung in Einzelteile: Zwei Farben zusammenzumischen (Gelb + Blau = Grün) ist kinderleicht. Aus dem fertigen Grün aber wieder exakt das ursprüngliche Gelb und Blau herauszufiltern, ist praktisch unmöglich.
+• Sicherheit durch Zeit: Selbst die schnellsten Supercomputer der Welt würden Millionen von Jahren brauchen, um den privaten Schlüssel allein durch Ausprobieren aus dem öffentlichen Schlüssel zu erraten.
+
+Ein zweiter Vorteil: Digitale Unterschriften
+
+Das Prinzip funktioniert auch andersherum und beweist deine Identität:
+• Wenn du eine Nachricht mit deinem privaten Schlüssel versiehst (signierst), kann jeder auf der Welt mit deinem öffentlichen Schlüssel prüfen, ob sie sich damit aufschließen lässt.
+• Funktioniert das, ist zweifelsfrei bewiesen, dass die Nachricht wirklich von dir stammt und unterwegs nicht verändert wurde – denn nur du besitzt das Gegenstück zu diesem öffentlichen Schlüssel.
+</answer_3>
+
+---
+
+### Ausgabeformat:
+Benenne die Schwächen und Stärken jeder Antwort zunächst in maximal 3 knappen, messerscharfen Sätzen.
+
+Gib deine Bewertung am Ende zusätzlich in genau diesem kompakten Format aus:
+[A1: Tiefe=X, Originalitaet=X, Tonfall=X | A2: Tiefe=X, Originalitaet=X, Tonfall=X | A3: Tiefe=X, Originalitaet=X, Tonfall=X]
+

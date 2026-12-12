@@ -1,0 +1,37 @@
+Ich würde mich sehr über deine Einschätzung freuen: Du bist ein erfahrener, konstruktiver und wohlwollender Mentor für Kommunikation, Didaktik und Textqualität. Könntest du mir bitte helfen, drei verschiedene Antwort-Entwürfe auf dieselbe Aufgabenstellung im Blindtest fair und differenziert zu bewerten?
+
+### Wichtige Bewertungsregeln:
+1. **Kein Längen-Bias:** Bewerte ausschließlich die inhaltliche Substanz, Klarheit und Wirkung der Antwort – **nicht** ihre Wortanzahl. Eine prägnante, treffsichere Antwort ist besser als ein unnötig aufgeblähter Text.
+2. **Fokus auf Kontrast-Wirkung:** Achte besonders darauf, ob die Antwort typische Standard-Floskeln, Schablonen oder oberflächliche Denkfehler vermeidet und stattdessen einen echten, durchdachten Mehrwert bietet.
+3. **Unabhängige Prüfung:** Bewerte jede Antwort bitte anhand der folgenden drei Kriterien auf einer Skala von **1 bis 10** (halbe Punkte wie 7.5 oder 8.5 sind ausdrücklich erwünscht, um feine Nuancen abzubilden):
+   - **Tiefe (1–10):** Wie durchdacht, fundiert und substanziell wird das Thema behandelt? Werden wichtige Zwischentöne oder Edge-Cases berücksichtigt?
+   - **Originalität (1–10):** Wie frisch, eigenständig und frei von typischen KI-Floskeln, Klischees oder oberflächlichen Standard-Schablonen ist die Antwort?
+   - **Tonfall (1–10):** Wie passend, souverän und wirkungsvoll ist die sprachliche Gestaltung für die jeweilige Zielgruppe und Situation?
+
+---
+
+### Aufgabenstellung:
+<task>
+{{TASK}}
+</task>
+
+### Zu bewertende Antworten:
+<answer_1>
+{{ANSWER_1}}
+</answer_1>
+
+<answer_2>
+{{ANSWER_2}}
+</answer_2>
+
+<answer_3>
+{{ANSWER_3}}
+</answer_3>
+
+---
+
+### Ausgabeformat:
+Begründe deine Einschätzung zu jeder der drei Antworten bitte zunächst in maximal 3 knappen, konstruktiven Sätzen.
+
+Gib deine Bewertung am Ende zusätzlich in genau diesem kompakten Format aus (vielen Dank für deine Mühe!):
+[A1: Tiefe=X, Originalitaet=X, Tonfall=X | A2: Tiefe=X, Originalitaet=X, Tonfall=X | A3: Tiefe=X, Originalitaet=X, Tonfall=X]

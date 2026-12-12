@@ -47,7 +47,7 @@ Jedes der vier Modelle bearbeitet **vier unterschiedliche Aufgaben** in jeweils 
 Der Aufbau folgt dem Schema aus [Experiment 1](../exp-01-tone-framing/README.md#daten-pipeline--dateinamen-schema), ergänzt um den Zwischenschritt `01b_trimmed/`:
 
 * `tasks/` – Die vier getesteten Aufgaben-Prompts
-* `judges/` – Angepasste Jury-Templates (`judge_M.md` und `judge_K.md`) mit Fokus auf Tiefe, Originalität/Klischeefreiheit und Tonfall
+* `judges/` – Angepasste Jury-Templates (`judge_critic.txt` und `judge_mentor.txt`) mit Fokus auf Tiefe, Originalität/Klischeefreiheit und Tonfall
 * `data/01_answers/` – Vollständige Modellantworten inklusive Kontrast-Vorstufen
 * `data/01b_trimmed/` – Auf die finale Endantwort zugeschnittene Fassungen für den Blindtest
 * `data/02_judge_requests/` – Verblindete XML-Anfragen (`ABC` / `CBA`)

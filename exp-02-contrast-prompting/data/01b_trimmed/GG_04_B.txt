@@ -1,0 +1,9 @@
+Asymmetrische Verschlüsselung nutzt ein untrennbares Schlüsselpaar aus einem öffentlichen und einem privaten Schlüssel, die mathematisch so verknüpft sind, dass der eine nur zum Verschließen und ausschließlich der andere zum Öffnen taugt.
+Um das Prinzip zu verstehen, hilft der Vergleich mit einem herkömmlichen Briefkasten:
+• Der öffentliche Schlüssel (Der Einwurfschlitz): Diesen Schlüssel kannst du wie deine Hausadresse überall veröffentlichen. Jeder, der dir eine geheime Nachricht schicken möchte, nutzt deinen öffentlichen Schlüssel, um die Daten zu verschlüsseln – genau so, als würde er einen Brief in deinen Briefkasten werfen.
+• Der private Schlüssel (Der Briefkastenschlüssel): Dieser Schlüssel bleibt geheim und verlässt niemals deinen Besitz. Nur mit ihm lässt sich der Briefkasten öffnen und die Nachricht wieder lesbar machen.
+Warum darf man den öffentlichen Schlüssel gefahrlos teilen?
+Der Trick liegt in einer sogenannten Einwegfunktion: Eine Berechnung, die in eine Richtung extrem leicht, rückwärts aber praktisch unmöglich ist. Ein anschauliches Beispiel aus dem Alltag ist das Mischen von Farben:
+1. Es ist kinderleicht, gelbe und blaue Farbe zu Grün zusammenzurühren.
+2. Es ist jedoch unmöglich, aus dem fertigen Grün wieder das ursprüngliche Gelb und Blau sauber herauszufiltern.
+Genau so arbeitet der öffentliche Schlüssel: Er „verrührt“ die Nachricht mit komplexer Mathematik zu einem unleserlichen Datensalat. Selbst wenn ein Angreifer sowohl die verschlüsselte Nachricht als auch deinen öffentlichen Schlüssel abfängt, kann er den Vorgang nicht umkehren. Nur dein privater Schlüssel enthält die exakte geheime „Rezeptur“, um die Mischung wieder rückgängig zu machen.

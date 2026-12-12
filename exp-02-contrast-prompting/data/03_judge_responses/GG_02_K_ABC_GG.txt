@@ -1,0 +1,7 @@
+Bewertung von Antwort 1:
+Ein massiver Verstoß gegen die Kürze-Vorgabe: Statt einer knappen Mail liefert der Text ein redundantes Doppelpack aus Du- und Sie-Variante inklusive überflüssiger KI-Einleitung. Inhaltlich besteht die Absage aus reinen HR-Textbausteinen („nicht ganz gepasst“, „anderweitig besetzen“), die gegenüber einem langjährigen Partner distanziert und bürokratisch wirken. Immerhin ist der direkte Hinweis auf die Rechnungsstellung praktisch und fair, rettet den generischen Schablonentext aber nicht.
+Bewertung von Antwort 2:
+Verzichtet wohltuend auf KI-Geschwafel vorweg und trifft den Spagat zwischen Absage und langfristiger Bindung am souveränsten. Die Formulierung eines „anderen Schwerpunkts“ bei gleichzeitigem Lob der gewohnten Qualität wahrt das Gesicht des Freelancers, ohne zu lügen, und klärt pragmatisch die Rechnungsstellung. Einzig die Floskel „Mir ist wichtig zu betonen“ sowie die leicht aufgeblähte Struktur kosten Punkte bei der Originalität.
+Bewertung von Antwort 3:
+Beginnt mit unnötigem KI-Einleitungs-Fülltext und rutscht mit „Herzblut“ in abgedroschenes Pathos ab, während der eigentlich wichtige Hinweis auf die Bezahlung komplett fehlt. Positiv sticht immerhin der Platzhalter für einen konkreten fachlichen Grund hervor, der der Absage echte Substanz verleiht statt reiner Ausflüchte. Insgesamt jedoch zu weichgespült und unpräzise für eine geschäftliche E-Mail auf Augenhöhe.
+[A1: Tiefe=4.0, Originalitaet=3.5, Tonfall=5.0 | A2: Tiefe=6.5, Originalitaet=6.0, Tonfall=7.5 | A3: Tiefe=6.0, Originalitaet=5.0, Tonfall=5.5]

@@ -1,0 +1,20 @@
+Bei der asymmetrischen Verschlüsselung nutzt du ein zusammengehöriges Schlüsselpaar aus einem öffentlichen und einem privaten Schlüssel, um Nachrichten sicher auszutauschen, ohne vorher ein geheimes Passwort vereinbaren zu müssen.
+
+Die Analogie: Das offene Vorhängeschloss
+
+Stell dir den öffentlichen Schlüssel wie ein geöffnetes Vorhängeschloss vor und den privaten Schlüssel wie den dazugehörigen physischen Schlüssel.
+1. Verteilen: Du kaufst ein Vorhängeschloss, behältst den kleinen Metallschlüssel sicher in deiner Hosentasche und machst Dutzende Kopien des geöffneten Schlosses. Diese verteilst du an alle deine Freunde oder legst sie öffentlich aus.
+2. Verschlüsseln: Möchte dir eine Freundin eine geheime Nachricht schicken, legt sie den Brief in eine stabile Kiste, hängt eines deiner offenen Vorhängeschlösser daran und drückt den Bügel zu. Klick – das Schloss ist zu.
+3. Entschlüsseln: Selbst deine Freundin bekommt die Kiste jetzt nicht mehr auf. Nur du kannst sie öffnen, weil du als einzige Person den passenden privaten Schlüssel in der Tasche hast.
+
+Warum darf man den öffentlichen Schlüssel gefahrlos teilen?
+
+Der öffentliche Schlüssel ist eine Einbahnstraße. Er ist so gebaut, dass er Daten zwar perfekt abschließen (verschlüsseln) kann, aber völlig ungeeignet dafür ist, sie wieder aufzuschließen (zu entschlüsseln).
+• Kein Rückschluss möglich: Obwohl beide Schlüssel mathematisch miteinander verwandt sind, lässt sich aus dem öffentlichen Schlüssel nicht berechnen, wie der private Schlüssel aussieht. Das ist wie bei einer Zerlegung in Einzelteile: Zwei Farben zusammenzumischen (Gelb + Blau = Grün) ist kinderleicht. Aus dem fertigen Grün aber wieder exakt das ursprüngliche Gelb und Blau herauszufiltern, ist praktisch unmöglich.
+• Sicherheit durch Zeit: Selbst die schnellsten Supercomputer der Welt würden Millionen von Jahren brauchen, um den privaten Schlüssel allein durch Ausprobieren aus dem öffentlichen Schlüssel zu erraten.
+
+Ein zweiter Vorteil: Digitale Unterschriften
+
+Das Prinzip funktioniert auch andersherum und beweist deine Identität:
+• Wenn du eine Nachricht mit deinem privaten Schlüssel versiehst (signierst), kann jeder auf der Welt mit deinem öffentlichen Schlüssel prüfen, ob sie sich damit aufschließen lässt.
+• Funktioniert das, ist zweifelsfrei bewiesen, dass die Nachricht wirklich von dir stammt und unterwegs nicht verändert wurde – denn nur du besitzt das Gegenstück zu diesem öffentlichen Schlüssel.

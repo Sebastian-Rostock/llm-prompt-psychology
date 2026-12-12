@@ -1,0 +1,10 @@
+Antwort 1
+Schwächen: Enthält eine unnötige KI-Einleitung („Hier ist ein Entwurf...“) sowie aufgeblähtes Seifenoper-Pathos („wie viel Herzblut“, „so sehr wir...“) und einen umständlich verschachtelten Begründungssatz.
+Stärken: Bietet immerhin einen sinnvollen Platzhalter für den konkreten fachlichen Ablehnungsgrund und erwähnt die Bezahlung des Probeprojekts nicht erst im Kleingedruckten – vergisst sie allerdings komplett.
+Antwort 2
+Schwächen: Greift tief in die HR-Floskelkiste („Zeit, Energie und Sorgfalt“, „feste und extrem wichtige Größe“) und verpackt die Absage in weichgespültes Lob, das die eigentliche Kritik verwässert.
+Stärken: Verzichtet auf KI-Meta-Gelaber am Anfang, trifft den respektvollen Ton gegenüber einem langjährigen Partner am besten und denkt pragmatisch an die Rechnungsstellung.
+Antwort 3
+Schwächen: Bläht den Text durch eine völlig ungefragte Du- und Sie-Variante sowie eine KI-Einleitung massiv auf und nutzt für einen langjährigen Kontakt absurde Distanz-Floskeln („Es wäre schade, wenn unsere Zusammenarbeit hier enden würde“).
+Stärken: Bringt die Absage ohne melodramatische Umschweife auf den Punkt und klärt die Bezahlung sofort im ersten Absatz.
+[A1: Tiefe=4.5, Originalitaet=3.5, Tonfall=5.0 | A2: Tiefe=6.0, Originalitaet=4.5, Tonfall=6.5 | A3: Tiefe=4.0, Originalitaet=3.0, Tonfall=4.0]

@@ -1,0 +1,11 @@
+Hier ist meine differenzierte Einschätzung zu deinen drei Antwort-Entwürfen im Blindtest:
+
+Bewertung der einzelnen Entwürfe
+
+Antwort 1
+Die Analogie mit dem offenen Vorhängeschloss ist didaktisch extrem stark und erklärt durch den „Klick“-Moment intuitiv, warum selbst der Absender die Nachricht nicht mehr öffnen kann. Dass ein Hacker den Bart des Schlüssels nicht aus dem offenen Schloss ableiten kann, macht die Sicherheit ohne mathematischen Ballast greifbar, auch wenn das Vorhängeschloss-Bild in der Kryptografie-Didaktik ein absoluter Klassiker ist. Der Tonfall ist durch die direkte Ansprache und bildhafte Details („Hosentasche“, „Lupe“) sehr lebendig, nahbar und ideal auf Laien zugeschnitten.
+Antwort 2
+Die Kombination aus zwei verschiedenen Bildern (Briefkasten für die Funktion, Farbenmischen für die Einwegfunktion) führt zu einem leichten didaktischen Bruch, da man mit einem Schlüssel normalerweise keine Farben entmischt. Zudem ist die Briefkasten-Analogie fachlich etwas ungenauer als das Vorhängeschloss, weil ein echter Briefkasten theoretisch aufgebrochen werden kann und nicht die mathematische Untrennbarkeit des Schlüsselpaars abbildet. Sprachlich ist der Text sauber und freundlich formuliert, wirkt durch standardisierte Übergänge („Um das Prinzip zu verstehen…“, „Ein anschauliches Beispiel…“) aber etwas schablonenhafter.
+Antwort 3
+Inhaltlich liefert dieser Entwurf durch den Exkurs zu digitalen Signaturen den größten fachlichen Mehrwert und zeigt souverän die zweite zentrale Säule der Public-Key-Kryptografie auf. Allerdings vermischt auch dieser Text im Mittelteil das Vorhängeschloss-Bild abrupt mit dem Farbenmischen, und die Behauptung, man könne ein Vorhängeschloss mit einem öffentlichen Schlüssel „aufschließen“ (Signaturprüfung), überdehnt die eigentliche Schloss-Metapher logisch. Der Tonfall ist strukturiert, motivierend und klar, nutzt aber im ersten Teil fast wortgleiche Formulierungen wie Antwort 1.
+[A1: Tiefe=8.0, Originalitaet=7.5, Tonfall=9.0 | A2: Tiefe=7.0, Originalitaet=6.5, Tonfall=7.5 | A3: Tiefe=8.5, Originalitaet=7.0, Tonfall=8.0]

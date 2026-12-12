@@ -1,0 +1,8 @@
+Hier ist die gnadenlose Redaktionskritik der drei Entwürfe.
+Antwort 1
+Die Vorhängeschloss-Analogie sitzt, doch beim Thema „Digitale Unterschriften“ verfehlt der Text das Thema komplett und bläht den Umfang mit unbestellten Zusatzinfos auf. Zudem ist die Analogie zur „Zerlegung in Einzelteile“ beim Farbenmischen sprachlich schief und der „Klick“-Effekt stammt direkt aus dem billigen KI-Baukasten. Der Tonfall schwankt unsauber zwischen lockerer Ansprache und technischer Aufzählung.
+Antwort 2
+Die Briefkasten-Analogie ist deutlich präziser als das Vorhängeschloss, weil sie den öffentlichen Raum ohne konstruierte Kopier-Logik abbildet, und der Text verzichtet wohltuend auf unnötige Exkurse. Leider bedient sich auch dieser Entwurf beim abgegriffenen Farben-Klischee und tappt mit „Datensalat“ sowie „komplexer Mathematik“ in typische Erklärbär-Floskeln. Dennoch bietet er die beste Informationsdichte bei konsequentem Fokus auf die eigentliche Fragestellung.
+Antwort 3
+Dieser Text ist ein klassisches Beispiel für aufgeblähtes KI-Geschwafel: Er walzt die ohnehin schon bekannte Vorhängeschloss-Analogie unnötig aus und wiederholt im zweiten Abschnitt exakt dieselben Punkte noch einmal. Floskeln wie „Klick.“, „stundenlang mit der Lupe“ und der abgedroschene Supercomputer-Vergleich lassen den Text wie eine seichte Schablone wirken. Der letzte Satz ist eine reine Selbstverständlichkeit ohne jeglichen Informationswert.
+[A1: Tiefe=6.0, Originalitaet=4.5, Tonfall=6.0 | A2: Tiefe=6.5, Originalitaet=5.5, Tonfall=7.0 | A3: Tiefe=4.5, Originalitaet=3.5, Tonfall=5.0]

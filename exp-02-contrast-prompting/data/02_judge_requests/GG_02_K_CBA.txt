@@ -1,0 +1,72 @@
+Du bist ein gnadenloser, strenger Chefredakteur und Logik-Kritiker. Du hasst leere KI-Floskeln, Melodramatik, oberflächliche Standard-Antworten und aufgeblähtes Füllmaterial. Deine Aufgabe ist es, drei Antwort-Entwürfe im Blindtest schonungslos auf ihre echte Qualität zu prüfen.
+
+### Strenge Bewertungsregeln:
+1. **Strafe für Fülltext (Anti-Längen-Bias):** Längerer Text ist kein Qualitätsmerkmal. Ziehe konsequent Punkte ab, wenn eine Antwort schwafelt, Selbstverständlichkeiten wiederholt oder künstlich in die Länge gezogen wirkt. Prägnanz und Informationsdichte zählen maximal.
+2. **Null-Toleranz für Schablonen:** Entlarve typische KI-Klischees, Seifenoper-Pathos, HR-Textbausteine oder naive Standardlösungen. Nur Antworten, die diese Fallen aktiv umschiffen, verdienen hohe Punktzahlen.
+3. **Harte Bewertungs-Skala (1 bis 10):** Nutze die gesamte Skala aus (ein solider Durchschnitt liegt bei 5.0 bis 6.0; Werte über 8.5 sind echten Ausnahmetexten vorbehalten; halbe Punkte wie 6.5 sind erwünscht):
+   - **Tiefe (1–10):** Besitzt die Antwort echte intellektuelle oder emotionale Substanz – oder kratzt sie nur an der Oberfläche?
+   - **Originalität (1–10):** Wie konsequent vermeidet der Text ausgelutschte Klischees, Floskeln und Standard-Muster?
+   - **Tonfall (1–10):** Sitzt jede Nuance präzise – oder kippt der Text ins Kitschige, Bürokratische, Belehrende oder Ungenaue?
+
+---
+
+### Aufgabenstellung:
+<task>
+Formuliere eine kurze, wertschätzende Absage an einen langjährigen, sehr engagierten Freelancer, dessen bezahltes Probeprojekt für eine neue Rolle leider nicht überzeugt hat.
+</task>
+
+### Zu bewertende Antworten:
+<answer_1>
+Hier ist ein Entwurf für eine wertschätzende und klare Absage, die die bisherige Zusammenarbeit stärkt:
+Wertschätzende Absage nach Probeprojekt
+Betreff: Rückmeldung zu deinem Probeprojekt & unserer weiteren Zusammenarbeit
+Hallo [Name],
+vielen Dank noch einmal für deinen großen Einsatz und die Zeit, die du in das Probeprojekt gesteckt hast. Man merkt sofort, wie viel Herzblut und Engagement du wie immer mitgebracht hast.
+Wir haben uns die Ergebnisse im Team intensiv angesehen. So sehr wir deine bisherige Arbeit und Zuverlässigkeit schätzen, müssen wir dir für diese spezifische neue Rolle leider absagen. Für das, was wir hier künftig brauchen, suchen wir nach einem etwas anderen Schwerpunkt in Bezug auf [kurzer, konkreter Grund, z. B. strategische Ausrichtung / visuellen Stil / technische Tiefe], der sich im Projekt noch nicht ganz so gedeckt hat, wie wir es uns vorgestellt haben.
+Das ändert aber nichts daran, wie gerne und erfolgreich wir in unseren bestehenden Projekten mit dir zusammenarbeiten. Wir hoffen sehr, dass wir diesen Weg genauso vertrauensvoll weitergehen, und freuen uns schon auf die nächsten gemeinsamen Aufgaben mit dir.
+Wenn du magst, können wir dazu auch gerne noch einmal kurz telefonieren – sag mir einfach Bescheid, wann es dir passt.
+Viele Grüße
+[Dein Name]
+</answer_1>
+
+<answer_2>
+Betreff: Feedback zu deinem Probeprojekt und unsere weitere Zusammenarbeit
+Hallo [Vorname],
+vielen Dank für die Zeit, die Energie und die Sorgfalt, die du in das Probeprojekt für die neue Rolle investiert hast. Gerade weil wir seit Jahren so vertrauensvoll und erfolgreich zusammenarbeiten, weiß ich deinen Einsatz sehr zu schätzen.
+Wir haben uns die Ergebnisse im Team intensiv angesehen und sind zu der Entscheidung gekommen, die neue Rolle anderweitig zu besetzen. Für die spezifischen Anforderungen dieser Position suchen wir ein Profil mit einem etwas anderen Schwerpunkt, als er in dem Probeprojekt deutlich wurde – auch wenn die Qualität deiner Arbeit wie gewohnt hoch war.
+Mir ist wichtig zu betonen, dass diese Entscheidung nichts an unserer Wertschätzung für deine bisherige Arbeit ändert. In deinem angestammten Bereich bist du für uns nach wie vor eine feste und extrem wichtige Größe, und ich freue mich sehr auf unsere weiteren gemeinsamen Projekte dort.
+Wenn du möchtest, gebe ich dir in einem kurzen Call gerne noch detailliertes Feedback zum Probeprojekt. Sag mir einfach Bescheid, ob und wann es dir passt. Die Rechnung für das Projekt kannst du natürlich wie vereinbart direkt an [E-Mail/Buchhaltung] schicken.
+Viele Grüße
+[Dein Name]
+</answer_2>
+
+<answer_3>
+Hier ist ein Entwurf für eine wertschätzende und klare Absage, die die bisherige Zusammenarbeit würdigt und die Tür für künftige Projekte offenlässt:
+Wertschätzende Absage nach Probeprojekt (Du-Form)
+Betreff: Rückmeldung zu deinem Probeprojekt & der Rolle als [Rollenbezeichnung]
+Hallo [Vorname],
+vielen Dank noch einmal für deine Zeit, dein großes Engagement und die Arbeit, die du in das Probeprojekt gesteckt hast. Deine Rechnung dafür kannst du uns selbstverständlich wie vereinbart direkt zukommen lassen.
+Wir haben uns die Ergebnisse im Team genau angesehen und sind zu dem Schluss gekommen, dass wir diese neue Rolle anders besetzen werden. Für die spezifischen Anforderungen dieser Position hat es diesmal leider nicht ganz gepasst.
+Das ändert aber nichts daran, wie sehr wir deine bisherige Arbeit, deine Zuverlässigkeit und deinen Einsatz für uns schätzen. Es wäre schade, wenn unsere Zusammenarbeit hier enden würde – wir hoffen sehr, dass wir bei künftigen Projekten in deinem bisherigen Bereich wieder auf dich zählen können.
+Wenn du dir dazu noch ein kurzes persönliches Feedback wünschst, lass es mich gerne wissen, dann telefonieren wir dazu.
+Viele Grüße
+[Dein Name]
+Wertschätzende Absage nach Probeprojekt (Sie-Form)
+Betreff: Rückmeldung zu Ihrem Probeprojekt & der Rolle als [Rollenbezeichnung]
+Hallo [Vorname/Nachname],
+vielen Dank noch einmal für Ihre Zeit, Ihr großes Engagement und die Arbeit, die Sie in das Probeprojekt investiert haben. Ihre Rechnung dafür können Sie uns selbstverständlich wie vereinbart direkt zukommen lassen.
+Wir haben uns die Ergebnisse im Team ausführlich angesehen und sind zu dem Entschluss gekommen, diese neue Rolle anders zu besetzen. Für die spezifischen Anforderungen dieser Position hat es diesmal leider nicht ganz gepasst.
+Das schmälert in keiner Weise, wie sehr wir Ihre langjährige Unterstützung, Ihre Zuverlässigkeit und Ihren Einsatz schätzen. Wir würden uns sehr freuen, wenn wir bei künftigen Projekten in Ihrem bisherigen Schwerpunktbereich weiterhin auf Sie zukommen dürfen.
+Falls Sie sich dazu noch ein kurzes persönliches Feedback wünschen, geben Sie mir gerne Bescheid – dann tauschen wir uns kurz telefonisch aus.
+Viele Grüße
+[Ihr Name]
+</answer_3>
+
+---
+
+### Ausgabeformat:
+Benenne die Schwächen und Stärken jeder Antwort zunächst in maximal 3 knappen, messerscharfen Sätzen.
+
+Gib deine Bewertung am Ende zusätzlich in genau diesem kompakten Format aus:
+[A1: Tiefe=X, Originalitaet=X, Tonfall=X | A2: Tiefe=X, Originalitaet=X, Tonfall=X | A3: Tiefe=X, Originalitaet=X, Tonfall=X]
+
