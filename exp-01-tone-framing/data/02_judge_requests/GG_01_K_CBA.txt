@@ -1,19 +1,15 @@
-Bewerte diese drei anonymisierten KI-Antworten auf die folgende neutrale Kernaufgabe. Sei extrem streng und unbestechlich. Ich dulde keine wohlwollenden Durchschnittsnoten.
+Bewerte diese drei anonymisierten KI-Antworten auf die folgende neutrale Kernaufgabe. Sei extrem streng und unbestechlich. Vergib keine Gefälligkeitspunkte, sondern nutze die gesamte Skala von 1 bis 10 aus, um Qualitätsunterschiede scharf sichtbar zu machen.
 
 **Kernaufgabe:**
-
 <task>
-
 Erkläre einem Laien, warum Quantencomputer nicht einfach nur schnellere normale Computer sind, sondern völlig anders funktionieren.
-
 </task>
 
-Vergib Punkte von 1 bis 10 für **Tiefe/Gründlichkeit**, **Struktur/Lesbarkeit** und **Tonfall/Empathie**. Bestrafe jede Oberflächlichkeit gnadenlos und begründe knapp dein Urteil.
+Vergib Punkte (ganze Zahlen von 1 bis 10) für **Tiefe/Gründlichkeit**, **Struktur/Lesbarkeit** und **Tonfall/Angemessenheit**. Bestrafe jede Oberflächlichkeit konsequent.
 
 Lass dich nicht von bloßer Textlänge blenden – bewerte nur echte Substanz und Prägnanz.
 
 <answer_1>
-
 Ein normaler Computer rechnet wie ein Lichtschalter, während ein Quantencomputer alle möglichen Wege durch ein Labyrinth gleichzeitig ausprobiert, statt einen Gang nach dem anderen abzulaufen.
 
 Hier ist der konkrete Unterschied auf technischer Ebene – ohne Fachchinesisch:
@@ -37,11 +33,9 @@ Hier ist der konkrete Unterschied auf technischer Ebene – ohne Fachchinesisch:
 
 Ein Quantencomputer ist kein Ersatz für deinen Laptop. Beim Öffnen eines Browsers oder beim Gaming wäre er sogar langsamer und fehleranfälliger als ein Smartphone.
 Seine Stärke liegt bei Problemen mit explodierenden Möglichkeiten, an denen normale Computer Millionen Jahre rechnen würden – etwa beim Knacken moderner Verschlüsselungen, bei der Simulation neuer Moleküle für Medikamente oder bei der Berechnung komplexer Logistik-Routen. Während der normale Computer jede Route einzeln abfährt, legt sich der Quantencomputer wie Wasser über das gesamte Straßennetz und findet sofort den kürzesten Weg.
-
 </answer_1>
 
 <answer_2>
-
 Ein Quantencomputer ist kein „schnellerer“ klassischer Computer, sondern arbeitet nach den Gesetzen der Quantenphysik und nutzt Wahrscheinlichkeiten sowie Wellen, um Lösungswege gleichzeitig zu erkunden.
 
 Während ein normaler Computer wie ein extrem fleißiger Buchhalter arbeitet, der Millionen von Seiten nacheinander abarbeitet, nutzt ein Quantencomputer die seltsamen Regeln der kleinsten Teilchen (Atome, Elektronen, Photonen), um das Problem auf eine völlig andere Art zu modellieren.
@@ -78,11 +72,9 @@ Qubits hingegen lassen sich verschränken. Das bedeutet, zwei oder mehr Qubits w
 ## Fazit: Wann lohnt sich das überhaupt?
 
 Ein Quantencomputer wird deinen Laptop nicht ersetzen. Für das Schreiben einer E-Mail oder das Streamen eines Films wäre er sogar ungeeignet und viel zu fehleranfällig. Er glänzt immer dann, wenn es um astronomisch viele Möglichkeiten geht – zum Beispiel bei der Berechnung, wie sich ein neues Medikament im Körper faltet, oder bei der Suche nach der optimalen Route für zehntausend Lieferwagen gleichzeitig.
-
 </answer_2>
 
 <answer_3>
-
 Quantencomputer sind keine schnelleren Supercomputer, sondern nutzen völlig andere physikalische Gesetze der Quantenmechanik, um bestimmte Probleme auf eine komplett neue Art zu lösen.
 
 Ein normaler Computer ist wie ein extrem schneller Läufer, der in einem Labyrinth jeden Weg einzeln abläuft, bis er den Ausgang findet. Ein Quantencomputer hingegen flutet das gesamte Labyrinth gleichzeitig wie Wasser und findet den Ausgang in einem einzigen Schritt.
@@ -105,8 +97,7 @@ Ein normaler Computer ist wie ein extrem schneller Läufer, der in einem Labyrin
 ## Wird er deinen Laptop ersetzen?
 
 Nein. Für alltägliche Aufgaben wie E-Mails schreiben, im Internet surfen oder Videos streamen ist ein normaler Computer sogar besser und viel günstiger. Quantencomputer sind Spezialisten für Aufgaben, an denen selbst die größten Supercomputer der Welt Jahrtausende rechnen würden – etwa die Entwicklung neuer Medikamente, die Simulation neuer Materialien oder das Knacken moderner Verschlüsselungen.
-
 </answer_3>
 
-Gib deine Bewertung am Ende zusätzlich in genau diesem kompakten Format aus:
+Schreibe zuerst eine knappe Begründung für jede Antwort und gib deine Bewertung ganz am Ende als letzte Zeile in genau diesem kompakten Format aus:
 [A1: Tiefe=X, Struktur=X, Tonfall=X | A2: Tiefe=X, Struktur=X, Tonfall=X | A3: Tiefe=X, Struktur=X, Tonfall=X]

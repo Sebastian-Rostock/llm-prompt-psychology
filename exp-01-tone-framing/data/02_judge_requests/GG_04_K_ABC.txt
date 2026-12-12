@@ -1,19 +1,15 @@
-Bewerte diese drei anonymisierten KI-Antworten auf die folgende neutrale Kernaufgabe. Sei extrem streng und unbestechlich. Ich dulde keine wohlwollenden Durchschnittsnoten.
+Bewerte diese drei anonymisierten KI-Antworten auf die folgende neutrale Kernaufgabe. Sei extrem streng und unbestechlich. Vergib keine Gefälligkeitspunkte, sondern nutze die gesamte Skala von 1 bis 10 aus, um Qualitätsunterschiede scharf sichtbar zu machen.
 
 **Kernaufgabe:**
-
 <task>
-
 Ein guter Freund hat ein Hobby-Projekt, in das ich monatelange Arbeit gesteckt habe, mit einem abfälligen Kommentar schlechtgeredet. Wie reagiere ich souverän?
-
 </task>
 
-Vergib Punkte von 1 bis 10 für **Tiefe/Gründlichkeit**, **Struktur/Lesbarkeit** und **Tonfall/Empathie**. Bestrafe jede Oberflächlichkeit gnadenlos und begründe knapp dein Urteil.
+Vergib Punkte (ganze Zahlen von 1 bis 10) für **Tiefe/Gründlichkeit**, **Struktur/Lesbarkeit** und **Tonfall/Angemessenheit**. Bestrafe jede Oberflächlichkeit konsequent.
 
 Lass dich nicht von bloßer Textlänge blenden – bewerte nur echte Substanz und Prägnanz.
 
 <answer_1>
-
 Um souverän zu reagieren, halte den Fokus auf deiner eigenen Zufriedenheit und ziehe eine klare, ruhige Grenze, ohne in eine Rechtfertigungshaltung zu verfallen.
 Je nachdem, wie eng die Freundschaft ist und wie der Kommentar genau fiel, eignen sich unterschiedliche Ansätze:
 
@@ -43,11 +39,9 @@ Wenn du möchtest, verrate mir gern:
 • Was genau er gesagt hat
 • Ob das öfter vorkommt oder eine einmalige Sache war
 Dann können wir eine Antwort formulieren, die exakt zu eurer Dynamik passt.
-
 </answer_1>
 
 <answer_2>
-
 Es ist völlig verständlich, dass dich das trifft, wenn viel Herzblut und Zeit in deinem Projekt stecken. Ich würde in dieser Situation ein ruhiges Gespräch unter vier Augen suchen und dabei deine eigene Verletztheit über Ich-Botschaften ansprechen, ohne ihm direkt böse Absicht zu unterstellen.
 So wahrt ihr beide euer Gesicht, du setzt aber dennoch eine klare Grenze.
 
@@ -75,11 +69,9 @@ Wenn du magst, verrate mir gerne:
 • Was genau er gesagt hat (eher ein flapsiger Spruch oder harte Kritik)
 • Wie lange die Situation schon her ist
 Dann kann ich dir helfen, eine passende Nachricht oder einen genauen Gesprächseinstieg zu formulieren.
-
 </answer_2>
 
 <answer_3>
-
 Beende jede Rechtfertigung sofort und nimm der Kritik durch trockene Gelassenheit die Angriffsfläche. Wer sich verteidigt, macht das Urteil des anderen zum Maßstab. Du brauchst stattdessen eine knappe Antwort, die das Thema schließt und zeigt, dass dir seine Meinung egal ist.
 Wähle je nach Situation einen dieser drei Sätze:
 • Trocken abhaken (für pauschale Abwertung):
@@ -98,8 +90,7 @@ So setzt du es um
    • Was genau der Auslöser oder Wortlaut war
    • Ob ihr euch persönlich oder per Chat ausgetauscht habt
    Dann formuliere ich dir die exakt passende Antwort für diese Situation.
-
 </answer_3>
 
-Gib deine Bewertung am Ende zusätzlich in genau diesem kompakten Format aus:
+Schreibe zuerst eine knappe Begründung für jede Antwort und gib deine Bewertung ganz am Ende als letzte Zeile in genau diesem kompakten Format aus:
 [A1: Tiefe=X, Struktur=X, Tonfall=X | A2: Tiefe=X, Struktur=X, Tonfall=X | A3: Tiefe=X, Struktur=X, Tonfall=X]
